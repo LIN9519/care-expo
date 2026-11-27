@@ -2,101 +2,6 @@
   "updated_at": "2026-11-27T00:00:00+08:00",
   "events": [
     {
-      "id": "healthcare-expo-taiwan-2026",
-      "name": "2026 台灣醫療科技展",
-      "name_en": "Healthcare+ Expo Taiwan 2026",
-      "start": "2026-12-03",
-      "end": "2026-12-06",
-      "region": "domestic",
-      "country": "台灣",
-      "city": "台北",
-      "venue": "南港展覽館一館 1F + 4F",
-      "organizer": "生策會（國家生技醫療產業策進會）",
-      "categories": ["smart", "telehealth", "ltc"],
-      "format": "展覽",
-      "admission": "免費入場，需事先線上報名",
-      "hours": "12/3–12/5 10:00–18:00；12/6 10:00–16:00",
-      "url": "https://expo.taiwan-healthcare.org/",
-      "sources": [
-        "https://expo.taiwan-healthcare.org/visit-website/homepage",
-        "https://geneonline.news/2026-healthcare-expo-preview-snq-forum-series-034/"
-      ],
-      "verification": "official",
-      "series": "healthcare-expo-taiwan",
-      "notes": "第十屆。展期間另有亞太醫療品質年會（12/4 上午）。"
-    },
-    {
-      "id": "scse-2027",
-      "name": "2027 智慧城市展",
-      "name_en": "Smart City Summit & Expo 2027 (SCSE)",
-      "start": "2027-03-16",
-      "end": "2027-03-19",
-      "region": "domestic",
-      "country": "台灣",
-      "city": "台北",
-      "venue": "南港展覽館二館",
-      "organizer": "台灣智慧城市產業聯盟",
-      "categories": ["smart", "telehealth"],
-      "format": "展覽＋論壇",
-      "admission": "依主辦單位公告",
-      "hours": "",
-      "url": "https://smartcity.org.tw/",
-      "sources": [
-        "https://en.smartcity.org.tw/index.php/en-us/about/scse-taipei",
-        "https://www.ctee.com.tw/news/20260804700208-439901"
-      ],
-      "verification": "official",
-      "series": "scse-taipei",
-      "notes": "展出主題含智慧醫療；主辦預估 700+ 參展單位、70+ 場論壇。"
-    },
-    {
-      "id": "atlife-2027",
-      "name": "ATLife 2027 臺灣輔具暨長期照護大展",
-      "name_en": "ATLife 2027 Taiwan Assistive Technology & Long-term Care Expo",
-      "start": "2027-05-13",
-      "end": "2027-05-16",
-      "region": "domestic",
-      "country": "台灣",
-      "city": "台北",
-      "venue": "南港展覽館一館 1F",
-      "organizer": "展昭國際企業、國立陽明交通大學 ICF 暨輔助科技研究中心",
-      "categories": ["at", "ltc", "smart"],
-      "format": "展覽",
-      "admission": "依主辦單位公告",
-      "hours": "10:00–18:00（最終日至 17:00）",
-      "url": "https://www.chanchao.com.tw/ATLife/",
-      "sources": [
-        "https://www.chanchao.com.tw/atlife/exhibitor.asp",
-        "https://www.chanchao.com.tw/expoDetail.asp?id=ATLIFE2027"
-      ],
-      "verification": "official",
-      "series": "atlife",
-      "notes": "國內規模最大的輔具暨長照專業展。"
-    },
-    {
-      "id": "medical-taiwan-2027",
-      "name": "台灣國際醫療暨健康照護展",
-      "name_en": "Medical Taiwan 2027",
-      "start": null,
-      "end": null,
-      "region": "domestic",
-      "country": "台灣",
-      "city": "台北",
-      "venue": "待主辦公布（2026 年於台北世貿一館）",
-      "organizer": "中華民國對外貿易發展協會（外貿協會）",
-      "categories": ["smart", "ltc", "telehealth", "at"],
-      "format": "展覽",
-      "admission": "專業買主／業界人士",
-      "hours": "",
-      "url": "https://www.medicaltaiwan.com.tw/",
-      "sources": [
-        "https://technews.tw/2026/01/05/taitramedical-taiwan2026ai/"
-      ],
-      "verification": "tba",
-      "series": "medical-taiwan",
-      "notes": "2027 年展期主辦單位尚未公布；上一屆 2026/6/25–6/27 於台北世貿一館舉行。系統每日檢查官網，公布後自動更新。"
-    },
-    {
       "id": "medica-2026",
       "name": "MEDICA 2026 德國杜塞道夫國際醫療展",
       "name_en": "MEDICA 2026",
@@ -107,7 +12,10 @@
       "city": "杜塞道夫 Düsseldorf",
       "venue": "Messe Düsseldorf",
       "organizer": "Messe Düsseldorf GmbH",
-      "categories": ["smart", "telehealth"],
+      "categories": [
+        "smart",
+        "telehealth"
+      ],
       "format": "展覽（與 COMPAMED 同期）",
       "admission": "專業人士",
       "hours": "",
@@ -121,6 +29,34 @@
       "notes": "全球規模最大的醫療器材展之一。"
     },
     {
+      "id": "healthcare-expo-taiwan-2026",
+      "name": "2026 台灣醫療科技展",
+      "name_en": "Healthcare+ Expo Taiwan 2026",
+      "start": "2026-12-03",
+      "end": "2026-12-06",
+      "region": "domestic",
+      "country": "台灣",
+      "city": "台北",
+      "venue": "南港展覽館一館 1F + 4F",
+      "organizer": "生策會（國家生技醫療產業策進會）",
+      "categories": [
+        "smart",
+        "telehealth",
+        "ltc"
+      ],
+      "format": "展覽",
+      "admission": "免費入場，需事先線上報名",
+      "hours": "12/3–12/5 10:00–18:00；12/6 10:00–16:00",
+      "url": "https://expo.taiwan-healthcare.org/",
+      "sources": [
+        "https://expo.taiwan-healthcare.org/visit-website/homepage",
+        "https://geneonline.news/2026-healthcare-expo-preview-snq-forum-series-034/"
+      ],
+      "verification": "official",
+      "series": "healthcare-expo-taiwan",
+      "notes": "第十屆。展期間另有亞太醫療品質年會（12/4 上午）。"
+    },
+    {
       "id": "ces-2027",
       "name": "CES 2027 消費性電子展（數位健康專區）",
       "name_en": "CES 2027 – Digital Health",
@@ -131,7 +67,10 @@
       "city": "拉斯維加斯 Las Vegas",
       "venue": "數位健康展區位於 Venetian Expo",
       "organizer": "Consumer Technology Association (CTA)",
-      "categories": ["smart", "telehealth"],
+      "categories": [
+        "smart",
+        "telehealth"
+      ],
       "format": "展覽＋Digital Health Summit",
       "admission": "僅限業界人士（不對一般民眾開放）",
       "hours": "",
@@ -154,7 +93,9 @@
       "city": "奧蘭多 Orlando",
       "venue": "Orlando World Center Marriott（另有線上參與）",
       "organizer": "Assistive Technology Industry Association",
-      "categories": ["at"],
+      "categories": [
+        "at"
+      ],
       "format": "研討會＋展覽",
       "admission": "需報名付費",
       "hours": "",
@@ -177,7 +118,10 @@
       "city": "杜拜 Dubai",
       "venue": "Dubai Exhibition Centre（Expo City）及 Dubai World Trade Centre",
       "organizer": "Informa Markets",
-      "categories": ["smart", "telehealth"],
+      "categories": [
+        "smart",
+        "telehealth"
+      ],
       "format": "展覽＋研討會",
       "admission": "專業人士",
       "hours": "",
@@ -200,7 +144,9 @@
       "city": "安納罕 Anaheim",
       "venue": "Anaheim Marriott",
       "organizer": "California State University, Northridge – Center on Disabilities",
-      "categories": ["at"],
+      "categories": [
+        "at"
+      ],
       "format": "研討會＋展覽",
       "admission": "需報名付費",
       "hours": "",
@@ -213,6 +159,33 @@
       "notes": "會前工作坊於 3/8（一）。"
     },
     {
+      "id": "scse-2027",
+      "name": "2027 智慧城市展",
+      "name_en": "Smart City Summit & Expo 2027 (SCSE)",
+      "start": "2027-03-16",
+      "end": "2027-03-19",
+      "region": "domestic",
+      "country": "台灣",
+      "city": "台北",
+      "venue": "南港展覽館二館",
+      "organizer": "台灣智慧城市產業聯盟",
+      "categories": [
+        "smart",
+        "telehealth"
+      ],
+      "format": "展覽＋論壇",
+      "admission": "依主辦單位公告",
+      "hours": "",
+      "url": "https://smartcity.org.tw/",
+      "sources": [
+        "https://en.smartcity.org.tw/index.php/en-us/about/scse-taipei",
+        "https://www.ctee.com.tw/news/20260804700208-439901"
+      ],
+      "verification": "official",
+      "series": "scse-taipei",
+      "notes": "展出主題含智慧醫療；主辦預估 700+ 參展單位、70+ 場論壇。"
+    },
+    {
       "id": "himss-2027",
       "name": "HIMSS27 全球醫療資訊大會暨展覽",
       "name_en": "HIMSS27 Global Health Conference & Exhibition",
@@ -223,7 +196,10 @@
       "city": "芝加哥 Chicago",
       "venue": "McCormick Place",
       "organizer": "HIMSS",
-      "categories": ["smart", "telehealth"],
+      "categories": [
+        "smart",
+        "telehealth"
+      ],
       "format": "研討會＋展覽",
       "admission": "需報名付費",
       "hours": "",
@@ -246,7 +222,11 @@
       "city": "上海",
       "venue": "國家會展中心（上海）",
       "organizer": "國藥勵展 Reed Sinopharm",
-      "categories": ["smart", "at", "ltc"],
+      "categories": [
+        "smart",
+        "at",
+        "ltc"
+      ],
       "format": "展覽",
       "admission": "專業人士",
       "hours": "",
@@ -270,7 +250,11 @@
       "city": "紐倫堡 Nürnberg",
       "venue": "NürnbergMesse",
       "organizer": "Vincentz Network",
-      "categories": ["ltc", "at", "smart"],
+      "categories": [
+        "ltc",
+        "at",
+        "smart"
+      ],
       "format": "展覽",
       "admission": "專業人士",
       "hours": "",
@@ -284,6 +268,34 @@
       "notes": "德語區最大的長期照護產業展，2027 年起更名為 care:xpo。"
     },
     {
+      "id": "atlife-2027",
+      "name": "ATLife 2027 臺灣輔具暨長期照護大展",
+      "name_en": "ATLife 2027 Taiwan Assistive Technology & Long-term Care Expo",
+      "start": "2027-05-13",
+      "end": "2027-05-16",
+      "region": "domestic",
+      "country": "台灣",
+      "city": "台北",
+      "venue": "南港展覽館一館 1F",
+      "organizer": "展昭國際企業、國立陽明交通大學 ICF 暨輔助科技研究中心",
+      "categories": [
+        "at",
+        "ltc",
+        "smart"
+      ],
+      "format": "展覽",
+      "admission": "依主辦單位公告",
+      "hours": "10:00–18:00（最終日至 17:00）",
+      "url": "https://www.chanchao.com.tw/ATLife/",
+      "sources": [
+        "https://www.chanchao.com.tw/atlife/exhibitor.asp",
+        "https://www.chanchao.com.tw/expoDetail.asp?id=ATLIFE2027"
+      ],
+      "verification": "official",
+      "series": "atlife",
+      "notes": "國內規模最大的輔具暨長照專業展。"
+    },
+    {
       "id": "hospitalar-2027",
       "name": "Hospitalar 2027 巴西聖保羅國際醫療展",
       "name_en": "Hospitalar 2027",
@@ -294,7 +306,10 @@
       "city": "聖保羅 São Paulo",
       "venue": "São Paulo Expo",
       "organizer": "Informa Markets",
-      "categories": ["smart", "telehealth"],
+      "categories": [
+        "smart",
+        "telehealth"
+      ],
       "format": "展覽",
       "admission": "專業人士",
       "hours": "11:00–20:00",
@@ -307,6 +322,33 @@
       "notes": "拉丁美洲最大醫療展。"
     },
     {
+      "id": "medical-japan-tokyo-2027",
+      "name": "Medical Japan 東京 2027 日本醫療展",
+      "name_en": "Medical Japan Tokyo 2027",
+      "start": "2027-05-26",
+      "end": "2027-05-28",
+      "region": "international",
+      "country": "日本",
+      "city": "東京 Tokyo",
+      "venue": "東京國際展示場（Tokyo Big Sight）",
+      "organizer": "RX Japan",
+      "categories": [
+        "smart",
+        "ltc",
+        "at"
+      ],
+      "format": "展覽（含照護／長照專區）",
+      "admission": "專業人士",
+      "hours": "10:00–17:00",
+      "url": "https://www.medical-jpn.jp/",
+      "sources": [
+        "https://cantonfair.net/event/21713-medical-japan-tokyo"
+      ],
+      "verification": "tbc",
+      "series": "medical-japan-tokyo",
+      "notes": "有一資料庫記為幕張展覽館且日期未定，出發前請以主辦公告為準。"
+    },
+    {
       "id": "himss-europe-2027",
       "name": "HIMSS27 Europe 歐洲醫療資訊大會",
       "name_en": "HIMSS27 Europe Health Conference & Exhibition",
@@ -317,7 +359,10 @@
       "city": "巴塞隆納 Barcelona",
       "venue": "待主辦公布",
       "organizer": "HIMSS",
-      "categories": ["smart", "telehealth"],
+      "categories": [
+        "smart",
+        "telehealth"
+      ],
       "format": "研討會＋展覽",
       "admission": "需報名付費",
       "hours": "",
@@ -330,6 +375,32 @@
       "notes": ""
     },
     {
+      "id": "whx-miami-2027",
+      "name": "WHX Miami 2027 邁阿密世界健康博覽會（原 FIME）",
+      "name_en": "World Health Expo Miami 2027 (formerly FIME)",
+      "start": "2027-06-16",
+      "end": "2027-06-18",
+      "region": "international",
+      "country": "美國",
+      "city": "邁阿密海灘 Miami Beach",
+      "venue": "Miami Beach Convention Center",
+      "organizer": "Informa Markets",
+      "categories": [
+        "smart",
+        "telehealth"
+      ],
+      "format": "展覽",
+      "admission": "專業人士",
+      "hours": "",
+      "url": "https://www.worldhealthexpo.com/",
+      "sources": [
+        "https://www.cantonfair.net/updated-information/fime-2027-june-miami-beach-planned-for-2027-06-16"
+      ],
+      "verification": "tbc",
+      "series": "whx-miami",
+      "notes": "美洲地區主要醫療器材展。"
+    },
+    {
       "id": "rehacare-2027",
       "name": "REHACARE 2027 德國杜塞道夫國際復健輔具展",
       "name_en": "REHACARE International 2027",
@@ -340,7 +411,10 @@
       "city": "杜塞道夫 Düsseldorf",
       "venue": "Messe Düsseldorf",
       "organizer": "Messe Düsseldorf GmbH",
-      "categories": ["at", "ltc"],
+      "categories": [
+        "at",
+        "ltc"
+      ],
       "format": "展覽",
       "admission": "專業人士與一般民眾",
       "hours": "10:00–18:00（最終日至 17:00）",
@@ -352,6 +426,60 @@
       "verification": "tbc",
       "series": "rehacare",
       "notes": "多個展覽資料庫日期一致，官網公告待系統自動比對確認。"
+    },
+    {
+      "id": "medica-2027",
+      "name": "MEDICA 2027 德國杜塞道夫國際醫療展",
+      "name_en": "MEDICA 2027",
+      "start": null,
+      "end": null,
+      "region": "international",
+      "country": "德國",
+      "city": "杜塞道夫 Düsseldorf",
+      "venue": "Messe Düsseldorf",
+      "organizer": "Messe Düsseldorf GmbH",
+      "categories": [
+        "smart",
+        "telehealth"
+      ],
+      "format": "展覽（與 COMPAMED 同期）",
+      "admission": "專業人士",
+      "hours": "",
+      "url": "https://www.medica-tradefair.com/",
+      "sources": [
+        "https://www.showsbee.com/fairs/104985-MEDICA-Dusseldorf-2027.html"
+      ],
+      "verification": "tba",
+      "series": "medica",
+      "notes": "2027 年展期主辦單位尚未公布；歷年皆於 11 月舉行，上一屆為 2026/11/16–11/19。系統每日檢查官網，公布後自動更新。"
+    },
+    {
+      "id": "medical-taiwan-2027",
+      "name": "台灣國際醫療暨健康照護展",
+      "name_en": "Medical Taiwan 2027",
+      "start": null,
+      "end": null,
+      "region": "domestic",
+      "country": "台灣",
+      "city": "台北",
+      "venue": "待主辦公布（2026 年於台北世貿一館）",
+      "organizer": "中華民國對外貿易發展協會（外貿協會）",
+      "categories": [
+        "smart",
+        "ltc",
+        "telehealth",
+        "at"
+      ],
+      "format": "展覽",
+      "admission": "專業買主／業界人士",
+      "hours": "",
+      "url": "https://www.medicaltaiwan.com.tw/",
+      "sources": [
+        "https://technews.tw/2026/01/05/taitramedical-taiwan2026ai/"
+      ],
+      "verification": "tba",
+      "series": "medical-taiwan",
+      "notes": "2027 年展期主辦單位尚未公布；上一屆 2026/6/25–6/27 於台北世貿一館舉行。系統每日檢查官網，公布後自動更新。"
     }
   ]
 }

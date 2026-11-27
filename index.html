@@ -5,96 +5,156 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>照護科技展覽通</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="國內外輔具、長期照護、遠距醫療、智慧醫療展覽公告，每日自動更新。">
+<meta name="description" content="國內外輔具、長期照護、遠距醫療、智慧醫療展覽檔期表，每日自動更新。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Noto+Sans+TC:wght@400;500;700&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="masthead">
-  <div class="wrap">
-    <span class="eyebrow">Assistive · Long-term Care · Telehealth · Smart Health</span>
-    <h1>照護科技展覽通</h1>
-    <p class="lede">彙整國內外輔具、長期照護、遠距醫療與智慧醫療相關展覽。每天自動比對各展覽官方網站的日期，展期變動或新一屆公布時會自動更新。</p>
-    <div class="meta-row">
-      <span>資料更新：<b id="updated">—</b></span>
-      <span>即將舉行：<b id="n-upcoming">—</b> 檔</span>
-      <span>國內 <b id="n-dom">—</b>／國外 <b id="n-intl">—</b></span>
-    </div>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#top" aria-label="照護科技展覽通 首頁">
+      <svg class="logo" viewBox="0 0 40 40" aria-hidden="true">
+        <rect x="1" y="1" width="38" height="38" rx="9" fill="var(--brand)"></rect>
+        <path d="M17 9h6v8h8v6h-8v8h-6v-8H9v-6h8z" fill="var(--brand-ink)"></path>
+        <circle cx="31" cy="9" r="4" fill="var(--accent-2)"></circle>
+      </svg>
+      <span class="brand-text"><b>照護科技展覽通</b><small>Care Tech Expo Board</small></span>
+    </a>
+    <nav class="mainnav" aria-label="主選單">
+      <a href="#schedule">展覽檔期</a>
+      <a href="#news">展覽新聞</a>
+      <a href="#about">資料說明</a>
+      <a href="#guide">使用說明</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap layout">
-  <aside class="filters" aria-label="篩選條件">
-    <div class="fgroup">
-      <label class="label" for="q">關鍵字</label>
-      <input id="q" class="search" type="search" placeholder="展名、城市、主辦單位…">
-    </div>
-    <div class="fgroup">
-      <span class="label">領域（可複選）</span>
-      <div class="chips" id="f-cat">
-        <button type="button" class="chip" data-cat="at" aria-pressed="false">輔具</button>
-        <button type="button" class="chip" data-cat="ltc" aria-pressed="false">長照</button>
-        <button type="button" class="chip" data-cat="telehealth" aria-pressed="false">遠距醫療</button>
-        <button type="button" class="chip" data-cat="smart" aria-pressed="false">智慧醫療</button>
-      </div>
-    </div>
-    <div class="fgroup">
-      <span class="label">地區</span>
-      <div class="chips" id="f-region">
-        <button type="button" class="chip" data-v="all" aria-pressed="true">全部</button>
-        <button type="button" class="chip" data-v="domestic" aria-pressed="false">國內</button>
-        <button type="button" class="chip" data-v="international" aria-pressed="false">國外</button>
-      </div>
-    </div>
-    <div class="fgroup">
-      <span class="label">狀態</span>
-      <div class="chips" id="f-status">
-        <button type="button" class="chip" data-v="active" aria-pressed="true">進行中＋即將舉行</button>
-        <button type="button" class="chip" data-v="tba" aria-pressed="false">日期待公布</button>
-        <button type="button" class="chip" data-v="ended" aria-pressed="false">已結束</button>
-        <button type="button" class="chip" data-v="all" aria-pressed="false">全部</button>
-      </div>
-    </div>
-    <div class="fgroup">
-      <label class="label" for="f-month">舉辦月份</label>
-      <select id="f-month" class="search"><option value="">不限</option></select>
-    </div>
-    <div class="fgroup">
-      <label class="label" for="f-country">國家</label>
-      <select id="f-country" class="search"><option value="">不限</option></select>
-    </div>
-    <button type="button" class="reset" id="reset">清除所有篩選</button>
-  </aside>
+<section class="banner" id="top">
+  <div class="wrap banner-in">
+    <h1>展覽檔期表</h1>
+    <p>輔具・長期照護・遠距醫療・智慧醫療｜國內外展覽每日自動更新</p>
+  </div>
+</section>
 
-  <section aria-live="polite" style="min-width:0">
-    <div class="results-head">
-      <h2>展覽列表</h2>
-      <span class="count" id="count"></span>
+<main class="wrap" id="schedule">
+  <div class="stats" aria-label="統計">
+    <div><span class="k">即將舉行</span><b id="n-upcoming">—</b><span class="u">檔</span></div>
+    <div><span class="k">國內</span><b id="n-dom">—</b><span class="u">檔</span></div>
+    <div><span class="k">國外</span><b id="n-intl">—</b><span class="u">檔</span></div>
+    <div><span class="k">日期待公布</span><b id="n-tba">—</b><span class="u">檔</span></div>
+    <div><span class="k">資料更新</span><b id="updated" class="date">—</b></div>
+  </div>
+
+  <div class="tabs" role="tablist" aria-label="展覽分類">
+    <button type="button" role="tab" class="tab" data-v="all" aria-selected="true">展覽總表</button>
+    <button type="button" role="tab" class="tab" data-v="domestic" aria-selected="false">國內展覽</button>
+    <button type="button" role="tab" class="tab" data-v="international" aria-selected="false">國外展覽</button>
+  </div>
+
+  <div class="toolbar">
+    <div class="field grow">
+      <label for="q">關鍵字搜尋</label>
+      <input id="q" type="search" placeholder="展覽名稱、城市、主辦單位">
     </div>
-    <div id="list"><p class="empty">載入中…</p></div>
+    <div class="field">
+      <label for="f-month">請選擇月份</label>
+      <select id="f-month"><option value="">全部月份</option></select>
+    </div>
+    <div class="field">
+      <label for="f-country">國家／地區</label>
+      <select id="f-country"><option value="">全部國家</option></select>
+    </div>
+    <div class="field">
+      <label for="f-status">展覽狀態</label>
+      <select id="f-status">
+        <option value="active">進行中及即將舉行</option>
+        <option value="tba">日期待公布</option>
+        <option value="ended">已結束</option>
+        <option value="all">全部</option>
+      </select>
+    </div>
+  </div>
 
-    <section class="panel" aria-labelledby="news-h">
-      <h2 id="news-h">相關展覽新聞</h2>
-      <p class="sub">每日自動從新聞來源擷取，依發布日期排序。</p>
-      <ul class="news" id="news"></ul>
-    </section>
+  <div class="catbar">
+    <span class="catlabel">展覽領域</span>
+    <div class="chips" id="f-cat">
+      <button type="button" class="chip" data-cat="at" aria-pressed="false"><i class="dot at"></i>輔具</button>
+      <button type="button" class="chip" data-cat="ltc" aria-pressed="false"><i class="dot ltc"></i>長期照護</button>
+      <button type="button" class="chip" data-cat="telehealth" aria-pressed="false"><i class="dot telehealth"></i>遠距醫療</button>
+      <button type="button" class="chip" data-cat="smart" aria-pressed="false"><i class="dot smart"></i>智慧醫療</button>
+    </div>
+    <span class="count" id="count"></span>
+    <button type="button" class="linkbtn" id="reset">清除篩選</button>
+  </div>
 
-    <section class="panel" aria-labelledby="how-h">
-      <h2 id="how-h">資料如何確保正確</h2>
-      <div class="how">
-        <div><h3>只收錄可查證的展期</h3><p>每檔展覽都附官方網站與資料來源連結。主辦單位尚未公布的展期一律標示「日期待公布」，不會用推測日期。</p></div>
-        <div><h3>每天自動比對官網</h3><p>系統每天連到各展覽官網擷取日期。官網日期與資料一致即標示「官方確認」；不一致會標示「官網日期有變動」並顯示偵測到的新日期。</p></div>
-        <div><h3>新一屆自動接續</h3><p>年度展覽結束後，系統自動建立下一屆項目，官網一公布日期就自動填入。</p></div>
-        <div><h3>狀態即時計算</h3><p>「進行中／即將舉行／已結束」與倒數天數依台灣時間在瀏覽時即時計算。</p></div>
+  <div class="table-wrap">
+    <table class="sched">
+      <thead>
+        <tr>
+          <th scope="col" class="c-date">展覽日期</th>
+          <th scope="col" class="c-name">展覽名稱</th>
+          <th scope="col" class="c-org">主辦單位</th>
+          <th scope="col" class="c-cat">領域</th>
+          <th scope="col" class="c-venue">展覽地點</th>
+          <th scope="col" class="c-status">狀態</th>
+        </tr>
+      </thead>
+      <tbody id="rows"><tr><td colspan="6" class="empty">載入中…</td></tr></tbody>
+    </table>
+  </div>
+
+  <section class="section" id="news" aria-labelledby="news-h">
+    <h2 id="news-h">展覽新聞</h2>
+    <p class="sub">每日自動彙整輔具、長照、遠距醫療、智慧醫療展覽相關新聞。</p>
+    <ul class="news" id="news-list"></ul>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="about-h">
+    <h2 id="about-h">資料說明</h2>
+    <div class="grid2">
+      <div>
+        <h3>收錄範圍</h3>
+        <p>國內外與輔具、長期照護、遠距醫療、智慧醫療相關的專業展覽及附展覽的研討會。每檔展覽皆附官方網站與資料來源。</p>
+        <h3>更新方式</h3>
+        <p>系統每天自動連到各展覽官方網站比對展期；年度展覽結束後自動建立下一屆，官網公布日期後自動填入；結束超過 120 天的展覽自動封存。</p>
       </div>
-    </section>
+      <div>
+        <h3>查證標示</h3>
+        <dl class="legend">
+          <dt><span class="verify official">官方確認</span></dt><dd>官方網站或主辦單位公告的日期與本站一致</dd>
+          <dt><span class="verify tbc">待官網確認</span></dt><dd>多個展覽資料庫日期一致，尚未在官網比對到</dd>
+          <dt><span class="verify auto">自動擷取</span></dt><dd>由官網自動擷取的新公布展期</dd>
+          <dt><span class="verify changed">日期有變動</span></dt><dd>官網日期與本站不同，請以官網為準</dd>
+          <dt><span class="verify tba">待公布</span></dt><dd>主辦單位尚未公布展期，本站不使用推測日期</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guide" aria-labelledby="guide-h">
+    <h2 id="guide-h">使用說明</h2>
+    <ol class="steps">
+      <li>用上方分頁切換「展覽總表／國內展覽／國外展覽」。</li>
+      <li>以月份、國家、狀態、關鍵字與領域標籤篩選，可同時使用多個條件。</li>
+      <li>點選展覽名稱下方的「詳細資訊」，查看展館、開放時間、入場方式、官方網站與資料來源。</li>
+      <li>點選「加入 Google 日曆」可將展期存入個人行事曆。</li>
+    </ol>
   </section>
 </main>
 
-<footer>
-  <div class="wrap">出發或報名前，請以各展覽官方網站公告為準。資料來源連結列於每檔展覽下方。</div>
+<footer class="footer">
+  <div class="wrap footer-in">
+    <div>
+      <b>照護科技展覽通</b>
+      <p>國內外輔具、長期照護、遠距醫療、智慧醫療展覽資訊整理。</p>
+    </div>
+    <div>
+      <p>展期、地點與入場規定以各展覽主辦單位公告為準，參展或參觀前請至官方網站確認。</p>
+      <p>最後更新：<span id="updated-foot">—</span></p>
+    </div>
+  </div>
 </footer>
 
 <script src="app.js"></script>
