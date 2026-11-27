@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>照護科技展覽通</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="國內外輔具、長期照護、遠距醫療、智慧醫療展覽公告，每日自動更新。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <span class="eyebrow">Assistive · Long-term Care · Telehealth · Smart Health</span>
+    <h1>照護科技展覽通</h1>
+    <p class="lede">彙整國內外輔具、長期照護、遠距醫療與智慧醫療相關展覽。每天自動比對各展覽官方網站的日期，展期變動或新一屆公布時會自動更新。</p>
+    <div class="meta-row">
+      <span>資料更新：<b id="updated">—</b></span>
+      <span>即將舉行：<b id="n-upcoming">—</b> 檔</span>
+      <span>國內 <b id="n-dom">—</b>／國外 <b id="n-intl">—</b></span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap layout">
+  <aside class="filters" aria-label="篩選條件">
+    <div class="fgroup">
+      <label class="label" for="q">關鍵字</label>
+      <input id="q" class="search" type="search" placeholder="展名、城市、主辦單位…">
+    </div>
+    <div class="fgroup">
+      <span class="label">領域（可複選）</span>
+      <div class="chips" id="f-cat">
+        <button type="button" class="chip" data-cat="at" aria-pressed="false">輔具</button>
+        <button type="button" class="chip" data-cat="ltc" aria-pressed="false">長照</button>
+        <button type="button" class="chip" data-cat="telehealth" aria-pressed="false">遠距醫療</button>
+        <button type="button" class="chip" data-cat="smart" aria-pressed="false">智慧醫療</button>
+      </div>
+    </div>
+    <div class="fgroup">
+      <span class="label">地區</span>
+      <div class="chips" id="f-region">
+        <button type="button" class="chip" data-v="all" aria-pressed="true">全部</button>
+        <button type="button" class="chip" data-v="domestic" aria-pressed="false">國內</button>
+        <button type="button" class="chip" data-v="international" aria-pressed="false">國外</button>
+      </div>
+    </div>
+    <div class="fgroup">
+      <span class="label">狀態</span>
+      <div class="chips" id="f-status">
+        <button type="button" class="chip" data-v="active" aria-pressed="true">進行中＋即將舉行</button>
+        <button type="button" class="chip" data-v="tba" aria-pressed="false">日期待公布</button>
+        <button type="button" class="chip" data-v="ended" aria-pressed="false">已結束</button>
+        <button type="button" class="chip" data-v="all" aria-pressed="false">全部</button>
+      </div>
+    </div>
+    <div class="fgroup">
+      <label class="label" for="f-month">舉辦月份</label>
+      <select id="f-month" class="search"><option value="">不限</option></select>
+    </div>
+    <div class="fgroup">
+      <label class="label" for="f-country">國家</label>
+      <select id="f-country" class="search"><option value="">不限</option></select>
+    </div>
+    <button type="button" class="reset" id="reset">清除所有篩選</button>
+  </aside>
+
+  <section aria-live="polite" style="min-width:0">
+    <div class="results-head">
+      <h2>展覽列表</h2>
+      <span class="count" id="count"></span>
+    </div>
+    <div id="list"><p class="empty">載入中…</p></div>
+
+    <section class="panel" aria-labelledby="news-h">
+      <h2 id="news-h">相關展覽新聞</h2>
+      <p class="sub">每日自動從新聞來源擷取，依發布日期排序。</p>
+      <ul class="news" id="news"></ul>
+    </section>
+
+    <section class="panel" aria-labelledby="how-h">
+      <h2 id="how-h">資料如何確保正確</h2>
+      <div class="how">
+        <div><h3>只收錄可查證的展期</h3><p>每檔展覽都附官方網站與資料來源連結。主辦單位尚未公布的展期一律標示「日期待公布」，不會用推測日期。</p></div>
+        <div><h3>每天自動比對官網</h3><p>系統每天連到各展覽官網擷取日期。官網日期與資料一致即標示「官方確認」；不一致會標示「官網日期有變動」並顯示偵測到的新日期。</p></div>
+        <div><h3>新一屆自動接續</h3><p>年度展覽結束後，系統自動建立下一屆項目，官網一公布日期就自動填入。</p></div>
+        <div><h3>狀態即時計算</h3><p>「進行中／即將舉行／已結束」與倒數天數依台灣時間在瀏覽時即時計算。</p></div>
+      </div>
+    </section>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">出發或報名前，請以各展覽官方網站公告為準。資料來源連結列於每檔展覽下方。</div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

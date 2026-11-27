@@ -1,0 +1,158 @@
+/* 版面：左側篩選欄 + 右側依月份分組的展覽時間軸；手機改為上下堆疊 */
+:root {
+  --bg: #f5f7f6;
+  --surface: #ffffff;
+  --ink: #15262b;
+  --muted: #5a6b70;
+  --line: #d9e1df;
+  --accent: #0b6e69;
+  --accent-ink: #ffffff;
+  --warn: #9a5b00;
+  --warn-bg: #fff3dc;
+  --danger: #a3261b;
+  --danger-bg: #fde8e5;
+  --ok: #1f6b3a;
+  --ok-bg: #e3f3e8;
+  --c-at: #2457a6;    --c-at-bg: #e6eefb;
+  --c-ltc: #a24c0a;   --c-ltc-bg: #fcecdf;
+  --c-tele: #6a3fa0;  --c-tele-bg: #f0e9f9;
+  --c-smart: #0b6e69; --c-smart-bg: #e0f2f0;
+  --font-body: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+  --font-head: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+  --font-data: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --radius: 10px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f1719; --surface: #172225; --ink: #e4ecea; --muted: #9aaeb0; --line: #2a3a3d;
+    --accent: #4fc2b8; --accent-ink: #0c1a1b;
+    --warn: #f0b660; --warn-bg: #3a2a10; --danger: #ff9488; --danger-bg: #3d1a16; --ok: #7fd49a; --ok-bg: #173022;
+    --c-at: #8cb4f5; --c-at-bg: #1b2a44; --c-ltc: #f2a768; --c-ltc-bg: #3a2413;
+    --c-tele: #c3a2f0; --c-tele-bg: #2c2140; --c-smart: #6fd3c8; --c-smart-bg: #12332f;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f1719; --surface: #172225; --ink: #e4ecea; --muted: #9aaeb0; --line: #2a3a3d;
+  --accent: #4fc2b8; --accent-ink: #0c1a1b;
+  --warn: #f0b660; --warn-bg: #3a2a10; --danger: #ff9488; --danger-bg: #3d1a16; --ok: #7fd49a; --ok-bg: #173022;
+  --c-at: #8cb4f5; --c-at-bg: #1b2a44; --c-ltc: #f2a768; --c-ltc-bg: #3a2413;
+  --c-tele: #c3a2f0; --c-tele-bg: #2c2140; --c-smart: #6fd3c8; --c-smart-bg: #12332f;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font: 15px/1.65 var(--font-body);
+}
+a { color: var(--accent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.wrap {
+  max-width: 1180px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+
+/* 頁首 */
+.masthead { border-bottom: 1px solid var(--line); background: var(--surface); }
+.masthead .wrap { padding-block: 28px 22px; display: grid; gap: 10px; }
+.eyebrow { font: 600 12px/1 var(--font-data); letter-spacing: .12em; color: var(--accent); text-transform: uppercase; }
+h1 { font: 700 clamp(26px, 4vw, 36px)/1.2 var(--font-head); margin: 0; text-wrap: balance; }
+.lede { margin: 0; color: var(--muted); max-width: 62ch; }
+.meta-row { display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 13px; color: var(--muted); }
+.meta-row b { color: var(--ink); font-family: var(--font-data); font-weight: 600; }
+
+/* 主版面 */
+.layout { display: grid; grid-template-columns: 270px minmax(0, 1fr); gap: 32px; padding-block: 28px 60px; }
+@media (max-width: 860px) { .layout { grid-template-columns: minmax(0, 1fr); gap: 20px; } }
+
+.filters { position: sticky; top: 16px; align-self: start; display: grid; gap: 20px; }
+@media (max-width: 860px) { .filters { position: static; } }
+.fgroup { display: grid; gap: 8px; }
+.fgroup > .label { font: 600 12px/1 var(--font-body); letter-spacing: .06em; color: var(--muted); }
+.search {
+  width: 100%; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px;
+  background: var(--surface); color: var(--ink); font: inherit;
+}
+select.search { appearance: auto; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip {
+  border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+  border-radius: 999px; padding: 5px 12px; font: 500 14px/1.4 var(--font-body); cursor: pointer;
+}
+.chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.chip[data-cat="at"][aria-pressed="true"] { background: var(--c-at); border-color: var(--c-at); color: var(--surface); }
+.chip[data-cat="ltc"][aria-pressed="true"] { background: var(--c-ltc); border-color: var(--c-ltc); color: var(--surface); }
+.chip[data-cat="telehealth"][aria-pressed="true"] { background: var(--c-tele); border-color: var(--c-tele); color: var(--surface); }
+.chip[data-cat="smart"][aria-pressed="true"] { background: var(--c-smart); border-color: var(--c-smart); color: var(--surface); }
+.reset { justify-self: start; background: none; border: 0; color: var(--accent); font: inherit; cursor: pointer; padding: 0; text-decoration: underline; }
+
+/* 結果 */
+.results-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 8px; }
+.results-head h2 { font: 700 18px/1.3 var(--font-head); margin: 0; }
+.count { color: var(--muted); font-size: 14px; }
+.month { margin-top: 26px; }
+.month-title {
+  font: 600 13px/1 var(--font-data); letter-spacing: .08em; color: var(--muted);
+  padding-bottom: 8px; border-bottom: 1px solid var(--line); margin: 0 0 4px;
+}
+
+.event {
+  display: grid; grid-template-columns: 108px minmax(0, 1fr); gap: 18px;
+  padding: 18px 0; border-bottom: 1px solid var(--line);
+}
+@media (max-width: 520px) { .event { grid-template-columns: minmax(0, 1fr); gap: 10px; } }
+.when { font-family: var(--font-data); font-variant-numeric: tabular-nums; }
+.when .d { white-space: nowrap; font-size: 21px; font-weight: 600; line-height: 1.15; }
+.when .w { font-size: 12px; color: var(--muted); }
+.when .tba { font-size: 14px; font-weight: 600; color: var(--warn); }
+.ev-body { display: grid; gap: 6px; min-width: 0; }
+.ev-top { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.ev-name { font: 700 17px/1.4 var(--font-head); margin: 0; text-wrap: balance; }
+.ev-en { color: var(--muted); font-size: 13px; margin-top: -4px; }
+.facts { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 2px 12px; font-size: 14px; margin: 4px 0 0; }
+.facts dt { color: var(--muted); }
+.facts dd { margin: 0; }
+.note { font-size: 14px; color: var(--muted); margin: 0; }
+.links { display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 14px; margin-top: 2px; }
+.links a { font-weight: 500; }
+
+.tag { font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 4px; }
+.tag.at { color: var(--c-at); background: var(--c-at-bg); }
+.tag.ltc { color: var(--c-ltc); background: var(--c-ltc-bg); }
+.tag.telehealth { color: var(--c-tele); background: var(--c-tele-bg); }
+.tag.smart { color: var(--c-smart); background: var(--c-smart-bg); }
+
+.status { font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 999px; border: 1px solid currentColor; }
+.status.live { color: var(--ok); background: var(--ok-bg); }
+.status.soon { color: var(--accent); }
+.status.tba { color: var(--warn); background: var(--warn-bg); }
+.status.ended { color: var(--muted); }
+.region { font-size: 12px; color: var(--muted); }
+
+.verify { font-size: 12px; display: inline-flex; gap: 4px; align-items: center; }
+.verify.official { color: var(--ok); }
+.verify.tbc, .verify.auto { color: var(--warn); }
+.verify.changed { color: var(--danger); background: var(--danger-bg); padding: 2px 8px; border-radius: 4px; }
+.verify.tba { color: var(--muted); }
+
+.event.is-ended { opacity: .62; }
+.empty { padding: 40px 0; color: var(--muted); }
+
+/* 新聞與說明 */
+.panel { margin-top: 44px; padding-top: 20px; border-top: 2px solid var(--ink); }
+.panel h2 { font: 700 18px/1.3 var(--font-head); margin: 0 0 4px; }
+.panel .sub { color: var(--muted); font-size: 14px; margin: 0 0 12px; }
+.news { list-style: none; margin: 0; padding: 0; display: grid; }
+.news li { padding: 10px 0; border-bottom: 1px solid var(--line); display: grid; gap: 2px; }
+.news .src { font-size: 12px; color: var(--muted); font-family: var(--font-data); }
+.how { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px 28px; font-size: 14px; }
+.how h3 { font: 700 15px/1.4 var(--font-head); margin: 0 0 4px; }
+.how p { margin: 0; color: var(--muted); }
+footer { color: var(--muted); font-size: 13px; padding-block: 24px 40px; border-top: 1px solid var(--line); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .event { transition: background-color .15s; }
+}

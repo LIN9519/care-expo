@@ -1,0 +1,53 @@
+name: 每日自動更新展覽資料並部署
+
+on:
+  schedule:
+    - cron: "17 0 * * *"   # 每天台灣時間 08:17
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  update-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 測試擷取程式
+        run: python -m unittest discover -s tests
+
+      - name: 檢查官網日期、建立下一屆、抓取新聞
+        if: github.event_name != 'push'
+        run: python scripts/update.py
+
+      - name: 有變動就提交
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "expo-bot"
+          git config user.email "expo-bot@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "自動更新展覽資料 $(date -u +%F)"
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: deploy
+        uses: actions/deploy-pages@v4
