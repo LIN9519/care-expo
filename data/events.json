@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27T20:24+08:00",
+  "updated_at": "2026-11-28T15:55+08:00",
   "events": [
     {
       "id": "medica-2026",
@@ -56,7 +56,7 @@
       "series": "healthcare-expo-taiwan",
       "notes": "第十屆。展期間另有亞太醫療品質年會（12/4 上午）。",
       "check": {
-        "checked_at": "2026-11-27T20:24+08:00",
+        "checked_at": "2026-11-28T15:54+08:00",
         "http_status": 200,
         "detected": [],
         "result": "not_found"
@@ -88,7 +88,7 @@
       "series": "ces",
       "notes": "穿戴式裝置、居家照護與 AI 健康科技集中展出。",
       "check": {
-        "checked_at": "2026-11-27T20:24+08:00",
+        "checked_at": "2026-11-28T15:54+08:00",
         "http_status": 200,
         "detected": [],
         "result": "not_found"
@@ -119,7 +119,7 @@
       "series": "atia",
       "notes": "會前研習課程於 1/21（四）。",
       "check": {
-        "checked_at": "2026-11-27T20:24+08:00",
+        "checked_at": "2026-11-28T15:54+08:00",
         "http_status": 200,
         "detected": [],
         "result": "not_found"
@@ -151,7 +151,7 @@
       "series": "whx-dubai",
       "notes": "中東地區最大醫療展。",
       "check": {
-        "checked_at": "2026-11-27T20:24+08:00",
+        "checked_at": "2026-11-28T15:54+08:00",
         "http_status": 403,
         "detected": [],
         "result": "not_found"
@@ -182,7 +182,7 @@
       "series": "csun-at",
       "notes": "會前工作坊於 3/8（一）。",
       "check": {
-        "checked_at": "2026-11-27T20:24+08:00",
+        "checked_at": "2026-11-28T15:55+08:00",
         "http_status": 200,
         "detected": [
           [
@@ -220,7 +220,7 @@
       "series": "scse-taipei",
       "notes": "展出主題含智慧醫療；主辦預估 700+ 參展單位、70+ 場論壇。",
       "check": {
-        "checked_at": "2026-11-27T20:24+08:00",
+        "checked_at": "2026-11-28T15:55+08:00",
         "http_status": 200,
         "detected": [],
         "result": "not_found"
@@ -252,7 +252,7 @@
       "series": "himss-global",
       "notes": "4/5 為會前活動（需另行報名），主會議與展覽 4/6–4/8。",
       "check": {
-        "checked_at": "2026-11-27T20:24+08:00",
+        "checked_at": "2026-11-28T15:55+08:00",
         "http_status": 200,
         "detected": [
           [
@@ -291,7 +291,7 @@
       "series": "cmef-spring",
       "notes": "多數來源為 4/7–4/10，另有一來源記為 4/9–4/12，出發前請以主辦公告為準。",
       "check": {
-        "checked_at": "2026-11-27T20:24+08:00",
+        "checked_at": "2026-11-28T15:55+08:00",
         "http_status": 200,
         "detected": [],
         "result": "not_found"
@@ -325,7 +325,7 @@
       "series": "altenpflege",
       "notes": "德語區最大的長期照護產業展，2027 年起更名為 care:xpo。",
       "check": {
-        "checked_at": "2026-11-27T20:24+08:00",
+        "checked_at": "2026-11-28T15:55+08:00",
         "http_status": 200,
         "detected": [
           [
@@ -368,7 +368,7 @@
       "series": "atlife",
       "notes": "國內規模最大的輔具暨長照專業展。",
       "check": {
-        "checked_at": "2026-11-27T20:24+08:00",
+        "checked_at": "2026-11-28T15:55+08:00",
         "http_status": 200,
         "detected": [
           [
@@ -433,7 +433,7 @@
       "series": "hospitalar",
       "notes": "拉丁美洲最大醫療展。",
       "check": {
-        "checked_at": "2026-11-27T20:24+08:00",
+        "checked_at": "2026-11-28T15:55+08:00",
         "http_status": 200,
         "detected": [
           [
@@ -471,7 +471,7 @@
       "series": "medical-japan-tokyo",
       "notes": "有一資料庫記為幕張展覽館且日期未定，出發前請以主辦公告為準。",
       "check": {
-        "checked_at": "2026-11-27T20:24+08:00",
+        "checked_at": "2026-11-28T15:55+08:00",
         "http_status": 200,
         "detected": [
           [
@@ -512,7 +512,7 @@
       "series": "himss-europe",
       "notes": "",
       "check": {
-        "checked_at": "2026-11-27T20:24+08:00",
+        "checked_at": "2026-11-28T15:55+08:00",
         "http_status": 403,
         "detected": [],
         "result": "not_found"
@@ -544,7 +544,7 @@
       "series": "whx-miami",
       "notes": "美洲地區主要醫療器材展。",
       "check": {
-        "checked_at": "2026-11-27T20:24+08:00",
+        "checked_at": "2026-11-28T15:55+08:00",
         "http_status": 403,
         "detected": [],
         "result": "not_found"
@@ -577,7 +577,7 @@
       "series": "rehacare",
       "notes": "多個展覽資料庫日期一致，官網公告待系統自動比對確認。",
       "check": {
-        "checked_at": "2026-11-27T20:24+08:00",
+        "checked_at": "2026-11-28T15:55+08:00",
         "http_status": 200,
         "detected": [
           [
@@ -610,11 +610,11 @@
       "sources": [
         "https://www.showsbee.com/fairs/104985-MEDICA-Dusseldorf-2027.html"
       ],
-      "verification": "auto",
+      "verification": "official",
       "series": "medica",
       "notes": "2027 年展期主辦單位尚未公布；歷年皆於 11 月舉行，上一屆為 2026/11/16–11/19。系統每日檢查官網，公布後自動更新。",
       "check": {
-        "checked_at": "2026-11-27T20:24+08:00",
+        "checked_at": "2026-11-28T15:55+08:00",
         "http_status": 200,
         "detected": [
           [
@@ -622,7 +622,7 @@
             "2027-11-18"
           ]
         ],
-        "result": "auto_filled"
+        "result": "match"
       }
     },
     {
@@ -653,7 +653,7 @@
       "series": "medical-taiwan",
       "notes": "2027 年展期主辦單位尚未公布；上一屆 2026/6/25–6/27 於台北世貿一館舉行。系統每日檢查官網，公布後自動更新。",
       "check": {
-        "checked_at": "2026-11-27T20:24+08:00",
+        "checked_at": "2026-11-28T15:55+08:00",
         "http_status": 200,
         "detected": [],
         "result": "pending"
