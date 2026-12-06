@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T15:54+08:00",
+  "updated_at": "2026-12-06T15:40+08:00",
   "items": [
     {
       "title": "高基創院59年首度進軍台灣醫療科技展- 商情",
@@ -19,6 +19,13 @@
       "title": "12/1起「新北市健康城市十年展」十年溫柔守護，讓健康成為最安心的日常！",
       "source": "康健雜誌",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01akRDYW15cHR1am1OS2JDQ1ZpTFBZelRGd3BxWUMweC1vcE1tZ0t0d25GQmtFdkl1d0JoaGZiUUF0dF9SWllidzNMQ0lTTU41YnZBRHgxWm8?oc=5",
+      "date": "2026-12-04",
+      "category": "ltc"
+    },
+    {
+      "title": "成大醫院亮相醫療展！AI助中風取栓快29分",
+      "source": "鏡週刊Mirror Media",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOMDJsamhQeHNFTkFVY0dvY3pqNnU1YnFlcWNfNWNlUlhsNHlKeDhUb2VmN0EyVENtSVE1NUMwRHBhT2wtSWZEQWVuZmE0SXlxbWlSaG1NSWk1NGpWbHc?oc=5",
       "date": "2026-12-04",
       "category": "ltc"
     },
@@ -51,16 +58,16 @@
       "category": "smart"
     },
     {
-      "title": "屏醫參展2026台灣醫療科技展 AI智慧醫療創新應用展現數位轉型成果",
-      "source": "Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMioANBVV95cUxNQ3laUkhpaGwyUmVOSzVkOGN3a05vSGphdVNIalp6OXdXY2gtMFV6OGdyeHR0ZXhsek5hWU9zeGdESGdfSW5yZTE1WkNuQzdnckVMTWViWmtHdVIyR3Nxd2hJc1Vwa0s0NXdZUHcyVXBpMnZuUGhUNkRUOTAwTUt4SXQzX0JFc0JlTnZaTk5nOGxNTFFQY2lTRFhLbkVmUUhNOTB0dGJENTZLdndqaFRpdzJsbElMTDlUVnZTb2lkc2hUWFdqZGxCcHNkb3JCWVJMOTZ4c25CMUJkVHBKeEZDc09nNHZjVGltd2hZcTBUdnM0MzFKd3dnVkZQc0tDZkZ6Z2Fsbk1zQnlCT2gwaW9uWk1DWnQ4WDJDZG5DV3M4VnJBOWR0MUZQRmh1dzRVX0dQUkMxZjRYWWtvWlp6M09za0txWGplZDRSMkVfVVFHanJTUG1UWUdURDhIUlpVOWFwSmRzWU5lQ1VFWURlNWpJTDVMZF95N05VbmxidGo0bXFuWmx6N3ZKY3lQY01KMTh0V055aHllUUx3Q1hrZjczcQ?oc=5",
+      "title": "第10屆台灣醫療科技展登場：推全新品牌 HXOVA，AI 代理、雲端訂閱成智慧醫療焦點",
+      "source": "CIO Taiwan",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1tMlVKZVlfUk5OakZqaHhTUzYtVTdoaWYwYmEtc2JRX2ktY2pfZWR3UUY1TC12Y3NHVmlSanc3cWxWWTRo?oc=5",
       "date": "2026-12-04",
       "category": "smart"
     },
     {
-      "title": "第10屆台灣醫療科技展登場：推全新品牌 HXOVA，AI 代理、雲端訂閱成智慧醫療焦點",
-      "source": "CIO Taiwan",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1tMlVKZVlfUk5OakZqaHhTUzYtVTdoaWYwYmEtc2JRX2ktY2pfZWR3UUY1TC12Y3NHVmlSanc3cWxWWTRo?oc=5",
+      "title": "屏醫參展2026台灣醫療科技展 AI智慧醫療創新應用展現數位轉型成果",
+      "source": "Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMioANBVV95cUxNQ3laUkhpaGwyUmVOSzVkOGN3a05vSGphdVNIalp6OXdXY2gtMFV6OGdyeHR0ZXhsek5hWU9zeGdESGdfSW5yZTE1WkNuQzdnckVMTWViWmtHdVIyR3Nxd2hJc1Vwa0s0NXdZUHcyVXBpMnZuUGhUNkRUOTAwTUt4SXQzX0JFc0JlTnZaTk5nOGxNTFFQY2lTRFhLbkVmUUhNOTB0dGJENTZLdndqaFRpdzJsbElMTDlUVnZTb2lkc2hUWFdqZGxCcHNkb3JCWVJMOTZ4c25CMUJkVHBKeEZDc09nNHZjVGltd2hZcTBUdnM0MzFKd3dnVkZQc0tDZkZ6Z2Fsbk1zQnlCT2gwaW9uWk1DWnQ4WDJDZG5DV3M4VnJBOWR0MUZQRmh1dzRVX0dQUkMxZjRYWWtvWlp6M09za0txWGplZDRSMkVfVVFHanJTUG1UWUdURDhIUlpVOWFwSmRzWU5lQ1VFWURlNWpJTDVMZF95N05VbmxidGo0bXFuWmx6N3ZKY3lQY01KMTh0V055aHllUUx3Q1hrZjczcQ?oc=5",
       "date": "2026-12-04",
       "category": "smart"
     },
@@ -72,16 +79,16 @@
       "category": "at"
     },
     {
-      "title": "3231 緯創- 〈醫療科技展〉緯創醫學深化精準醫療與智慧輔具布局拓展智慧醫療版圖- 股市爆料同學會",
-      "source": "CMoney",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5IUEszTW9DcnFhSFZzdGVnbXdhSG9xVlI3LTVIZXZDZWVfSlltQmFiZ1A0WU40bVQ2Z3hoeEdhbmFqM1BUbWNEWmNzbS1wcF8wODc1bmdpa18?oc=5",
+      "title": "友善觀展再升級！中美館「無階梯漫遊地圖」打造共融藝術體驗",
+      "source": "臺中市政府全球資訊網",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56NWlUQVcyaGljNGR4YUk1ZFoxUHRpYWtoQnZaTWV2cHRabUwxdjdKWTJzejllTVZUQzdWcl9OLVlVT1gyc3V1MHFXWUJvVWVGVlE?oc=5",
       "date": "2026-12-03",
       "category": "at"
     },
     {
-      "title": "桃竹苗5單位橫掃金展獎！客製化輔具助身障就業 打造友善職場",
-      "source": "中時新聞網",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtcHJhdGhJQk1paDBLNlVPa1FMLXNfTllvNDFsaXVxbk5va3Z5dDdGZHl0ZGFuVXJmMFZTd3RZUVpDNk1YYnFiYmV2SUNtU1RRaTVJTi1OM19jZlQ5VDJ6UTRVSjl0WU1ULXVwd193?oc=5",
+      "title": "3231 緯創- 〈醫療科技展〉緯創醫學深化精準醫療與智慧輔具布局拓展智慧醫療版圖- 股市爆料同學會",
+      "source": "CMoney",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5IUEszTW9DcnFhSFZzdGVnbXdhSG9xVlI3LTVIZXZDZWVfSlltQmFiZ1A0WU40bVQ2Z3hoeEdhbmFqM1BUbWNEWmNzbS1wcF8wODc1bmdpa18?oc=5",
       "date": "2026-12-03",
       "category": "at"
     },
@@ -107,9 +114,9 @@
       "category": "telehealth"
     },
     {
-      "title": "2026 台灣醫療科技展 / 台大醫院用 AI 助理讓照護更周全，展現智慧遠距照護新突破",
-      "source": "Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNcWJnNjh4aTNYamt6OWhmd1hmS19Ja245YzduUnNEMkdYaWp4aU0ydnN5aFRldDIwZzNkaUU1THFxc2NtQ0cyM1JwRlV4TXBMRDdDNVNVTmNYSVpVNFQzRGVFYnY3Z3ZMUDcxYTRBRGdrU19ZdWRNQWwyNlM1bXZwSzMzRzRobHhrQm5VTThPeHV2SHd4Z09CRS1KNUxEdWVUMWNyQWNHQTAwN0x4ZmlOQ1pyTUZqLU5zZTNQTzN3Q0Z6ZzZNaGlKeFdVaTd5OG1BYVJYUHY0TXR2eTA5YXhab21VNHFYZU5LM0plbmd1YVBoU3ZFZmhodktFbUtEOE03ZGJXcm9VajNPNUptR09HcEV3UkJlem1EdVJZeEpkTXZfajhvQ1I0RXVYa29wMzV5VVVuNW9IQ1B1QVRTV0ZBX0hlbGRkVjZielA2NldOUG8?oc=5",
+      "title": "2026 台灣醫療科技展/ 台大醫院用AI 助理讓照護更周全，展現智慧遠距照護新突破- 健康新聞",
+      "source": "PChome Online 新聞",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSnVRS3R2WGdSYjdlcktDRE02MklWNWQzdEpKcF9XR3J4bXd5N0JrZWRvQU10ZnQzb1lvM0I1NVZfbWhkakZnVWt4ZFBiMkFsVDNaeDFvelMtNktNQVByMjJOV21GTXlXc2V2ZnhET1FLZ3NkMUVUbmVOVzhLa056cmdiREJ5b3hGZmZB?oc=5",
       "date": "2026-12-03",
       "category": "telehealth"
     },
@@ -117,6 +124,13 @@
       "title": "【台灣醫療科技展】2026台灣醫療科技展 馬偕紀念醫院推出臨床創新與智能應用成果",
       "source": "健康醫療網",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQazJ1dVN0V0tOVVpKZHM5NTNOQlNQVXRUdkVYelY3aG91ekI1Qk1SYXNKblVZdzV1SUhFY2NJRXA1eEJOMGZONXNqYUZ1b2YtME9yNHdn?oc=5",
+      "date": "2026-12-03",
+      "category": "telehealth"
+    },
+    {
+      "title": "2026醫療科技展》鴻海秀智慧醫療「五層蛋糕」！從算力到臨床AI，姜志雄看好多模態醫學模型",
+      "source": "Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxPeWtiX1NZTEFoaG1PeXhKTEZKbjVrYXdDRmJ0NEIzS3pOY19yaGJ1UmFmMWNNLWVrdUpKZWd2Q0d0OEM1RGJpOEdXX2hRdHdwN2Z5NzNEWFBSSEgyZ3JHN1o4WEhvU1VNNzNDN3pYalNPUlREOHNEX01KVGpUS1RXdG52UDd0bW1rZU40dGRuVW4zeEl4Nms3NGNvcThteUIwNUZjNE9paF9TN2xGYVZONG5pVkZaeDNELXE0NjRsc1RTaDJ1eHJSM3NVMzR0WWQxcUlIRnNhYmtWWEI1ZHhQdHpoQmF4cFVVdXAySDdIVVgtMWtOZ25pRUd2M1hYSW5OSXlKNnNqSFZRb21fZXAxYklMUU5wX3I3S3ZIY01wZFd2bDVZQ3F4aWJKMFdvSGw4RndKc1ZlLVZ0T05vMGtrbnpUWDNDVFpuTC1yY2YtaEJhb2ZXNFdmMVdTU2hTZk5KOU1WTXEzR1hoNTBBV0JGcjRyRkdHVmp1LTN5b3BWdXVKdjNkNFZvYnVyaFZYNnpsX3ptUW1yMlJidVE4Y2U3X0NJRTlYd1ptYkZndFh5eGhSdmNpZWJPNGNBSklOSUtJU3BCQWxoYVRxY3ZMY3JER3VzU2FjWnpRdnphaXI4V0dhUEMyN0NEcXlGdkNJSmY3M2xGMVVna2g?oc=5",
       "date": "2026-12-03",
       "category": "telehealth"
     },
@@ -135,13 +149,6 @@
       "category": "smart"
     },
     {
-      "title": "仁寶 PolyMedX 於醫療展展示智慧醫療四大應用",
-      "source": "UDN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LbWlsRlV4TWdXQmxTOVJWaUVqeEZHb3RXZjgtbzRNa28zczVIS2czQklIYWJ3cExoZGRtYjdseXRrV2U4NHl4VGVXLTA0MURF0gFWQVVfeXFMTTh5VmZYSkkzdEhveWVSb0E2bGdhZGQ1ZHBtYXh3cmhDc1NNRkl0NUxuR0owMTJtYmtsRF8td3FvU0Z1RjV2dG1Mb0JPdHNXdmJUUVIzMVE?oc=5",
-      "date": "2026-12-03",
-      "category": "smart"
-    },
-    {
       "title": "仁寶參展醫療科技展秀智慧醫療營運協同解決方案- 新聞",
       "source": "MoneyDJ",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeHpfaVJQOElsQllPSmF4THNCcHc2Wnp2TDA1QS16X2pxc0UzcG8yWjN4RGlaNmZ0YU5VbEtUTjlYN25EdHZXeEZ3STNUTVpVYTdzN09MZXA1ak9HQml2RnFLbnRheEI1NGthNnpRZmc0S3FKa1lVQ1h2TEdVX095Nkt0UjNQYW9CYjdoMV9mVHRhdw?oc=5",
@@ -149,30 +156,23 @@
       "category": "smart"
     },
     {
-      "title": "遠東醫電連續兩年榮獲國家新創精進獎！ 攜手Microsoft及醫療夥伴參展2026台灣醫療科技展",
-      "source": "今周刊",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQVdiWWRadFB5MHJTOWVNUVc2QW9KQ2N6SUptLVBPV2QxOGVzYzB1eF9LQnVNdVQ5bGxOSjJHdkktMGpydlU5MTVfM0RNUVFWZlVla1k3SnRoUV9ITkltRUI0YXJIWXdCU0JoSTFTUFp4UU1paUNOYXBKUC1CWWgyWg?oc=5",
-      "date": "2026-12-01",
-      "category": "telehealth"
+      "title": "仁寶 PolyMedX 於醫療展展示智慧醫療四大應用",
+      "source": "UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LbWlsRlV4TWdXQmxTOVJWaUVqeEZHb3RXZjgtbzRNa28zczVIS2czQklIYWJ3cExoZGRtYjdseXRrV2U4NHl4VGVXLTA0MURF0gFWQVVfeXFMTTh5VmZYSkkzdEhveWVSb0E2bGdhZGQ1ZHBtYXh3cmhDc1NNRkl0NUxuR0owMTJtYmtsRF8td3FvU0Z1RjV2dG1Mb0JPdHNXdmJUUVIzMVE?oc=5",
+      "date": "2026-12-03",
+      "category": "smart"
     },
     {
-      "title": "台北生醫前進德國醫材展 從精準診斷到智慧照護拚國際合作 | 中華日報",
-      "source": "LINE TODAY",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04S3FwRlBYbjN5ZGotTVBTdkpMME04TEp6SGJIaUNkNXZQRjRMeG54LVpjYnQ2QmU3XzREblVDN1VTNDVkS0VUblVCY0hEOGw0TzVkNVF3?oc=5",
-      "date": "2026-11-20",
-      "category": "ltc"
+      "title": "勞動部第23屆金展獎表揚33家績優單位 首設就業支持組深化職場共融",
+      "source": "勞動部全球資訊網",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92NkhITER3WWRJcDFRTUxCQzZwaVBQbXNXQlljX0t5Vm15enJWcTIwOWl6LWQ4Z2VsNTA1eEc0NzI2dnI2Tm9VRmlIby1HN2QwbkJYOXFNNkM?oc=5",
+      "date": "2026-12-01",
+      "category": "at"
     },
     {
       "title": "伊甸身障服務成果展開幕 創造獨一無二的精彩",
       "source": "中央社 CNA",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6Z0xOdWszcWtuQko0aVRtR1gyUHRrVm80UGxiTWRHZzR3Vjd2WjFISUYwdG91ZDZFRzJWYTdxNVBwenVoODV5Wldpc1UzVlRhUEQxQ2RB?oc=5",
-      "date": "2026-11-17",
-      "category": "at"
-    },
-    {
-      "title": "爭取全球市場商機 竹科領軍參加德國MEDICA展",
-      "source": "台灣好新聞",
-      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOUHhwY1lTWU8zN3ZuRE9rV001bzVVYThOSXJhZDdxUHVXVWFDcElNdmNWdlRZRWVjVjVxa3A4dEpCLTdldF9oNVpKM29wajBpNnlGcXU5OG96d3o3QTV6SnVmZk1EaWVaOHBUN3pDUkF6YXdqcjNxTWxBS3lxVE9Sd3l0aEdudldValNLUktoMWZaU01PSVBidUVmQlNCb25RNFVVcUpSYWIyRldLOVB2T2VKYmZ4XzJzYXp4b2V6ZEdhX0JDS1NwS3JCYmNiRENCZW41cEJMZG1mTTNPZU45UDU4VXhhOHVVYVMweG5XNVozc0pVeGtEU3lhUmlmQl9HUDdDd2swUXpZRnpYNUFPd1Q4NXU3OU1KRkQ4eXFfXzM5cm9od3c?oc=5",
       "date": "2026-11-17",
       "category": "at"
     },
@@ -191,11 +191,25 @@
       "category": "at"
     },
     {
+      "title": "「創世40守護如石」特展開幕 伊正攜手企業善士一人一力讓愛永續",
+      "source": "波新聞",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB1LUhmc1ZRMEVwanZHOUVKWWtxVmNCclh2U25DSjNCeFcySUNDLVoyRFRwSGgxNlZWOWpQN01Sc254ZEpTZE02UjFWZjktQ0kzTFFTMFoxN3hHcHp4Q25uNVVvRQ?oc=5",
+      "date": "2026-11-04",
+      "category": "ltc"
+    },
+    {
       "title": "台南\"聽見寂靜\"倡議展 帶大眾認識聾人文化",
       "source": "公視新聞",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9zVVN1U1gzb0FsTGJ4ZllsOTVZdTNlMWVXdUozWTFIa1ZEM1kxMFhUdmVtLWJ5b1RmVG1wY3ZhR09BMEZYTEJicEhNUndLOEk?oc=5",
       "date": "2026-10-30",
       "category": "at"
+    },
+    {
+      "title": "高雄長照專業海報展呈現復能成果 1.3萬人受惠重拾生活自主",
+      "source": "品觀點",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CR2tLQXBLS2tsbFppVnU1cjJYWFgxQTU4a2lqTTVJSGR4YnQ1bFpWbW9qZjZqU25WVS1ZUk1lV1pvS1d1X0tSZWR4NGt2YW1saEhkXw?oc=5",
+      "date": "2026-10-30",
+      "category": "ltc"
     },
     {
       "title": "為展現長期照顧專業服務推動成果，高雄市政府衛生局昨（29）日於高雄市高齡整合長期照護中心舉辦「115年度長照專業服務聯繫會議暨主題展」，集結全市長照專業服務特約單位，透過27件真實服務案例，呈現物理治療師、職能治療師、語言治療師、護理師及營養師等",
@@ -205,24 +219,10 @@
       "category": "ltc"
     },
     {
-      "title": "高雄長照專業海報展呈現復能成果 1.3萬人受惠重拾生活自主",
-      "source": "Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxNZEZXWjZsSVBNdUJxRDZOSjJwYmV2cUVvTXBKUTdOX1F3d1huMkd1Tl9DOVF3Y3JtREVTYmhRTEgzS01LZzBmT0Z4emxHQkxoN3RsY01EcndaZ2ZjaHFDS3RPd29BZUtNNTNVMFpkM3UzTWphVkc3YkI3YzB1a3hzMUkxN0kzSHJJOExYdXpBd1BmZUdRS1JrZzctX2lDcVQxQ01uLURRZ2NjdDBpaGZrM1FHdGJHd0hvcURCamNMTUVNeXlCbWZYSWVFSlQzcGFMcE5HMi1TTks2WWs1bFZOVXFyQUZ2bXhZeXpFYkd6MHgwSGFSalFjaENCUnR3dEMxbWRieTdzZDBrMUZyV2MzSEUxNmFHZUtVN1UyYllrdWhmc1pNQUlFRzlKNW5IZF9FMENiWkNkUjBZWVo1VEJZMkllT1pLaG5TVzdmM0JtQ0NsajdDdWdmenJ2Uk5kWGs1N0ZLN1M4RUlHeHkwUm9hb3VVa3hZNTFrUmQ4aWR2YzZJYmRV?oc=5",
-      "date": "2026-10-29",
-      "category": "ltc"
-    },
-    {
       "title": "2026台南健康嘉年華開幕 展至10/24免費入場體驗智慧健康",
       "source": "報新聞 Mega News",
       "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPRC1uRnFKWVMxWHRzN2U3MTNwU3JidmNKelJ6TVdyZERSa2Z0ZVFxMzVDU3E4czlOWFJrQWU4UzBUaUNtallyc3lxYnB1VEhhbXNIdmhoUEloTVByYS1pLUFXT2pWelhJUzlZbGhrckVoSnBSdURYOGVKaVdmYVdMeGR3YnpmVFlTaHNsTDRKY21fSFlrZ25lYzFsVDFYREIxOUdIdW5POXlCc2xZZkEwTlhkZkRHS2ZWQnpVdy1HUlJzaTNqck5SMkdERm9obmh4SDNPQi1HalJFcWwtaVV6dFpKVGRfWmxoN0t6Sk54Z1lRbENiQ0JtalBOZ3NVcFR0aEFDNG9SdUZuZjJLLWlwWFhtX2x5RzRYa3RUNlF5Mzd4S3FCbG5Jck9hbzlSVUlKWXFBd1Y3YVRSMHpCQkp4U0Y3aHc1ajBGd0kxaEp5Y0o2RzlycG5vOFdFSXJmYS0zakFvRlg2aw?oc=5",
       "date": "2026-10-23",
-      "category": "ltc"
-    },
-    {
-      "title": "長庚大學育成中心攜手T-SOX長照展 迎接輔大運管學程體驗",
-      "source": "中央社 CNA",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pUXE0TXI1djdsOVBPZXNtZU9ueDFLLTA4YUNSLUhtWjFPVEF2Zm1TVmhxczRuMjlmVFJ4Qm5acUdPajNlUGRJaFYwOHpuclhyUURITHNR?oc=5",
-      "date": "2026-10-07",
       "category": "ltc"
     }
   ]
