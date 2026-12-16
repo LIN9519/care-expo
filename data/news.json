@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-16T03:36+08:00",
+  "updated_at": "2026-12-16T19:46+08:00",
   "items": [
+    {
+      "title": "2027台灣國際醫療暨健康照護展 徵展啟動",
+      "source": "蕃新聞",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fcHkyRm9jeUxOd0pDSmJOZmlvLWtkay1DTUtBVk05dGJKbl93ZVlrME5xa2ZDeTVyMXFDeFc3SUQ2U2o1dEdiN1ZYTDI2cGtxR0E?oc=5",
+      "date": "2026-12-16",
+      "category": "ltc"
+    },
     {
       "title": "〈國際醫療展〉2027國際醫療暨健康照護展啟動徵展 首次規劃智慧復健及醫療穿戴新商機",
       "source": "鉅亨網",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5JenhCN184UlR5YXMyeFE5bVVsNUVwUmNBSXBBbTFHdWtHQnVUeFNZdVFWUGxWQXIwNVItVmtaWm1QaTQ3NnlaeGNQU0JiNDQ?oc=5",
-      "date": "2026-12-14",
-      "category": "at"
-    },
-    {
-      "title": "國際醫療暨健康照護展徵展啟動　聚焦智慧復健與醫療穿戴新商機",
-      "source": "ETtoday財經雲",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHbmg4WFdhOU9ybE5nc0xWYmFmR1lHWmZjSjVMTWV5Ni1raXk1VF9zbVF2NGtDOVhfbjZxSGZaRkx1bDR2eEhaVFA1YkllRmdvc3fSAVBBVV95cUxOcE1rRDFkODZ0YTJCc3ZYaW9uYUFmb3dyQjBoaFZBaDJpY3llRjA1VzVSdkxmZVQ5c1B0SEFWbnpQd3R2djY2RnktdldtM0J4VA?oc=5",
       "date": "2026-12-14",
       "category": "at"
     },
@@ -44,6 +44,13 @@
       "category": "at"
     },
     {
+      "title": "臺南輔具服務深入社區新營忠政社區科技輔具特展吸引200人參與- 生活新聞",
+      "source": "PChome Online 新聞",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV081dnRkUUN4TzRJa0JEejRZMnF1d21nc0VucmcxVmtpQXJ1UlZLN2VxN3dvYVVZMktzWFBwVEUxVjEzYWNuNEZOZlRVTnNnaXZZWTNzXzl2NEMzZ1lBLWtQVEMzRk9Jb3U5bTc1Z0hseF9rR2FTV1VRUVoyTUUtbzdRamdyb24zek5JNg?oc=5",
+      "date": "2026-12-08",
+      "category": "at"
+    },
+    {
       "title": "全球資訊網 - 新聞與公告 - 本部新聞 - 國軍參與台灣醫療科技展 展現智慧醫療成果 - 中華民國國防部- 全球資訊網",
       "source": "中華民國國防部- 全球資訊網",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LeGJDakhhbV93cTVmUERlQW95T0hDTF9nTGpuR1BEVnRwN29ialdFS21xRWZ4THFtN2VtUlNGUUpZWHVxcE9RanJVWVZmQQ?oc=5",
@@ -58,13 +65,6 @@
       "category": "ltc"
     },
     {
-      "title": "成大醫院亮相醫療展！AI助中風取栓快29分",
-      "source": "鏡週刊Mirror Media",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8wNE44emhFdHoyU3FnemE3dFBNTjc5eDFQSFdtTHowakRnRzlpTnBYMTJFcTRtUGRXeFJ4TUFxa3F4Yno4al9kN2pNRHNiQUJKcmZ6RVZoMnlyV3Nl?oc=5",
-      "date": "2026-12-04",
-      "category": "ltc"
-    },
-    {
       "title": "2026 台灣醫療科技展/ 台大醫院用AI 助理讓照護更周全，展現智慧遠距照護新突破- 健康新聞",
       "source": "PChome Online 新聞",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSnVRS3R2WGdSYjdlcktDRE02MklWNWQzdEpKcF9XR3J4bXd5N0JrZWRvQU10ZnQzb1lvM0I1NVZfbWhkakZnVWt4ZFBiMkFsVDNaeDFvelMtNktNQVByMjJOV21GTXlXc2V2ZnhET1FLZ3NkMUVUbmVOVzhLa056cmdiREJ5b3hGZmZB?oc=5",
@@ -75,6 +75,13 @@
       "title": "五大核心亮點為展區主軸中醫大暨醫療體系首度亮相AI陪伴機器人！串聯醫院24小時遠距照護資源",
       "source": "TVBS新聞",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBvSk55TjgtanNvQldJSWdHcXZKWUU5a053d2gyYzFOZGphWUNFWWJTUWxSSXczdkJiZ0Y3WkROR1B3cUw1SGtzbmM4X3liQQ?oc=5",
+      "date": "2026-12-04",
+      "category": "telehealth"
+    },
+    {
+      "title": "12/1起「新北市健康城市十年展」十年溫柔守護，讓健康成為最安心的日常！",
+      "source": "康健雜誌",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01akRDYW15cHR1am1OS2JDQ1ZpTFBZelRGd3BxWUMweC1vcE1tZ0t0d25GQmtFdkl1d0JoaGZiUUF0dF9SWllidzNMQ0lTTU41YnZBRHgxWm8?oc=5",
       "date": "2026-12-04",
       "category": "telehealth"
     },
@@ -100,13 +107,6 @@
       "category": "ltc"
     },
     {
-      "title": "醫療科技展登場副總統盼跨域結合打造護體神山| 產經",
-      "source": "中央社 CNA",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jNU5rdTdHUjMyMjBQd21MM3dndDJaZEczY0lzQUd6VGZmWXRZUkhCb0trTkhWZzJua2NxdXRLR1RTc1U2dnNYbUNOZnY1SWFpeEduLThjNkExVmhnN0E?oc=5",
-      "date": "2026-12-03",
-      "category": "ltc"
-    },
-    {
       "title": "台灣醫療科技展今登場「AI機器人與遠距醫療」成主秀 各醫院亮點一次看",
       "source": "Yahoo新聞",
       "link": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxNTkI3cUZxLUM0VHlvbmdaa3BQZ0llMTJza2U4ZHZyZjV2YWM1N214M1hWaXZtTTZrYWh3WVhxc3pjbnVGcHg0SUdfZ2poU0tvdzZMM1dZTERUSk1NMEVQeU9qeUh2cjRkUnFySFg2VVBKdG50MmJVQTRPX0VoYVY3WFhXZG9ZSzRJRThVOGpxeW1HbE5TUUU4cm0zYjJ1SVJIT2lDUG5JZkp3NkxlQVlGS1F5LWRjYTF6NFpsU2kwTUFsUjN5TTducGVrUGk1R1paeHBjUzZjcF9XTVBZci1HTU9yQ2xGTUFsUXp0c3FMTHltcFFIX0o5MHN4SEcybDM2SENFZFlIWUxQTDVKbGl1clVfY2VVclFRR1AzZm5iNTRuMVZMWUtJU2JIaXByajlnUGZXSXRSekxubHVMSWZjVHNlbkRNX0FNT1o2XzJ2bGo4UE1Ra01xNmRCZHVoa0ZKZHVOU1J0WjhjamxYekhfTHNfV0tuSVlpY25uUm4ycmRZekhPMTVwZGtPSENtM0pacW9iTTVucHR0b2dEbWl3U1VaMGJhcUM0YmFB?oc=5",
@@ -114,16 +114,9 @@
       "category": "telehealth"
     },
     {
-      "title": "2026台灣醫療科技展 高醫聚焦偏鄉遠距智慧醫療",
-      "source": "臺灣導報",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lTkNYLTZwcnRzNEtvRUlBV25JZVFiX2VYcWlFUWRkZVhyQ3pjanRnTkxxWmZXRFkzRmtLcGlod1BWeG9rT3lCaXRpMFZsczlFRFhxaA?oc=5",
-      "date": "2026-12-03",
-      "category": "telehealth"
-    },
-    {
-      "title": "從遠洋船舶到偏鄉！高醫智慧醫療跨越山海守護健康2026醫療科技展呈現健康零距離、遠距醫療照護成果 - 墨新聞-MORE News",
-      "source": "墨新聞-MORE News",
-      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE02SGVEUzNoMm1KalR3NGxzYk1EUERUOEJzVkdNbWtMNmtWSlgzSmJ1N29YRE5IRkxKY2d4MGtfdzBmdw?oc=5",
+      "title": "從遠洋船舶到偏鄉！高醫智慧醫療跨越山海守護健康2026醫療科技展呈現健康零距離、遠距醫療照護成果",
+      "source": "視傳媒",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uSkktaUVjaWlpN1hVOWhkSERxY18yRkNpT0t3T0J0LVdUQW1mVGpxdkwwS3lqa2NpcFhzMjYwYVhzOTJqc2JLZmhGWGhsNEhnQ0pKS0ZIUTRNazVzS1lwVzk3V3AxNUJVUHc4?oc=5",
       "date": "2026-12-03",
       "category": "telehealth"
     },
@@ -135,9 +128,9 @@
       "category": "telehealth"
     },
     {
-      "title": "仁寶參展醫療科技展秀智慧醫療營運協同解決方案- 新聞",
-      "source": "MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeHpfaVJQOElsQllPSmF4THNCcHc2Wnp2TDA1QS16X2pxc0UzcG8yWjN4RGlaNmZ0YU5VbEtUTjlYN25EdHZXeEZ3STNUTVpVYTdzN09MZXA1ak9HQml2RnFLbnRheEI1NGthNnpRZmc0S3FKa1lVQ1h2TEdVX095Nkt0UjNQYW9CYjdoMV9mVHRhdw?oc=5",
+      "title": "副總統：共同打造智慧醫療與生醫產業的護體神山 向世界展現臺灣精準健康潛能",
+      "source": "中華民國總統府",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jSk41VUpkLWw4UXlqUGN3VzNZcC04S3kyRGYwODgxWWdnYXo0aHlsMkZReDd1UllET1lOeXAyNXNnX0RlOGFlakNMRm9PMnVf?oc=5",
       "date": "2026-12-03",
       "category": "smart"
     },
@@ -145,6 +138,13 @@
       "title": "中科六家創新醫材廠商亮相醫療科技展 展現智慧醫療新能量",
       "source": "經濟日報",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83M2dLcDhld2Zvd1BtV2lBSFRqdHBsZHlmbjh5Y0dyLURsLUs1X1d3SVRoM3g5UlZzVnBzQ2RISGdUYzZBUmZnY09INFRiODRVNTc3OU5OY2twd9IBX0FVX3lxTFBRazdjQ1RuekZBcy02dkU0MWtFcnk5WUFrb1hJSUtobXpYTlc2YS1qNWg1T0NxRncwVDY2S3RQZGVFNVNFdnlDSjdzYUxBUnliNnhMZmp1SnZEWGVsc0FZ?oc=5",
+      "date": "2026-12-03",
+      "category": "smart"
+    },
+    {
+      "title": "仁寶參展醫療科技展秀智慧醫療營運協同解決方案- 新聞",
+      "source": "MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeHpfaVJQOElsQllPSmF4THNCcHc2Wnp2TDA1QS16X2pxc0UzcG8yWjN4RGlaNmZ0YU5VbEtUTjlYN25EdHZXeEZ3STNUTVpVYTdzN09MZXA1ak9HQml2RnFLbnRheEI1NGthNnpRZmc0S3FKa1lVQ1h2TEdVX095Nkt0UjNQYW9CYjdoMV9mVHRhdw?oc=5",
       "date": "2026-12-03",
       "category": "smart"
     },
@@ -163,23 +163,16 @@
       "category": "smart"
     },
     {
-      "title": "新光醫院醫療科技展秀智慧照護成果深化台日醫療合作| 全球中央",
-      "source": "中央社 CNA",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0SjJDVTZPRkxaUE5LU1AwRWdhWmtjdjlJYWc0UkJudU9hcFJmcTV1eWsyaF8zMjFQNmtfSlVTWnRBTEtDSHpidEtGd2ZzRExVXzVDUDVRdzVmakdfLThiYzNudTVUdw?oc=5",
-      "date": "2026-12-03",
-      "category": "smart"
-    },
-    {
-      "title": "【台灣醫療科技展】新光醫院2026台灣醫療科技展登場展現智慧醫療創新能量深化臺日醫療合作健康深耕共創永續",
-      "source": "健康醫療網",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3Mmp4anVaeEVPMGdlM25naUNIVVV0MWVBMnVSS1dld2hDSmVEMDZBNlk1aVFBa2RpaWdDdklqbmFBeUVWcUs5QnhwTHBSZFU1S2gxMlh3?oc=5",
+      "title": "【臺灣醫療科技展開幕】蕭副總統：打造智慧醫療與生醫「護體神山」 | 青年日報",
+      "source": "LINE TODAY",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NbzZIaHktUWdwR0pVcTFuaFd4aVVBcndoRkhRYjAyY3dMVnpMVmctVWN2M29iUHE4MEhRR2RmcjdaajVhdUhJLVg5cDhFTHlJb3k5c053?oc=5",
       "date": "2026-12-03",
       "category": "smart"
     },
     {
       "title": "勞動部第23屆金展獎表揚33家績優單位 首設就業支持組深化職場共融",
       "source": "勞動部全球資訊網",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpX1NIUEhDXzNiTkdjb1ZfTTFKMXdpV2dtTDBNcTYzeENhVVJxRUtVZ1ZkeFpWT3ZjenZqWkluOWE2clUwVUFQMU11eEhENkEzS0pTTFdPOVpCc2xpMGc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92NkhITER3WWRJcDFRTUxCQzZwaVBQbXNXQlljX0t5Vm15enJWcTIwOWl6LWQ4Z2VsNTA1eEc0NzI2dnI2Tm9VRmlIby1HN2QwbkJYOXFNNkM?oc=5",
       "date": "2026-12-01",
       "category": "at"
     },
@@ -223,6 +216,13 @@
       "source": "Yahoo新聞",
       "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxNZEZXWjZsSVBNdUJxRDZOSjJwYmV2cUVvTXBKUTdOX1F3d1huMkd1Tl9DOVF3Y3JtREVTYmhRTEgzS01LZzBmT0Z4emxHQkxoN3RsY01EcndaZ2ZjaHFDS3RPd29BZUtNNTNVMFpkM3UzTWphVkc3YkI3YzB1a3hzMUkxN0kzSHJJOExYdXpBd1BmZUdRS1JrZzctX2lDcVQxQ01uLURRZ2NjdDBpaGZrM1FHdGJHd0hvcURCamNMTUVNeXlCbWZYSWVFSlQzcGFMcE5HMi1TTks2WWs1bFZOVXFyQUZ2bXhZeXpFYkd6MHgwSGFSalFjaENCUnR3dEMxbWRieTdzZDBrMUZyV2MzSEUxNmFHZUtVN1UyYllrdWhmc1pNQUlFRzlKNW5IZF9FMENiWkNkUjBZWVo1VEJZMkllT1pLaG5TVzdmM0JtQ0NsajdDdWdmenJ2Uk5kWGs1N0ZLN1M4RUlHeHkwUm9hb3VVa3hZNTFrUmQ4aWR2YzZJYmRV?oc=5",
       "date": "2026-10-29",
+      "category": "ltc"
+    },
+    {
+      "title": "2026台南健康嘉年華開幕 展至10/24免費入場體驗智慧健康",
+      "source": "報新聞 Mega News",
+      "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPRC1uRnFKWVMxWHRzN2U3MTNwU3JidmNKelJ6TVdyZERSa2Z0ZVFxMzVDU3E4czlOWFJrQWU4UzBUaUNtallyc3lxYnB1VEhhbXNIdmhoUEloTVByYS1pLUFXT2pWelhJUzlZbGhrckVoSnBSdURYOGVKaVdmYVdMeGR3YnpmVFlTaHNsTDRKY21fSFlrZ25lYzFsVDFYREIxOUdIdW5POXlCc2xZZkEwTlhkZkRHS2ZWQnpVdy1HUlJzaTNqck5SMkdERm9obmh4SDNPQi1HalJFcWwtaVV6dFpKVGRfWmxoN0t6Sk54Z1lRbENiQ0JtalBOZ3NVcFR0aEFDNG9SdUZuZjJLLWlwWFhtX2x5RzRYa3RUNlF5Mzd4S3FCbG5Jck9hbzlSVUlKWXFBd1Y3YVRSMHpCQkp4U0Y3aHc1ajBGd0kxaEp5Y0o2RzlycG5vOFdFSXJmYS0zakFvRlg2aw?oc=5",
+      "date": "2026-10-23",
       "category": "ltc"
     }
   ]
