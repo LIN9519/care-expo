@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T13:59+08:00",
+  "updated_at": "2026-12-27T13:52+08:00",
   "items": [
     {
       "title": "2027台灣國際醫療暨健康照護展 徵展啟動",
@@ -9,27 +9,6 @@
       "category": "ltc"
     },
     {
-      "title": "2027台灣國際醫療暨健康照護展徵展啟動聚焦智慧復健與醫療穿戴新商機- 商情",
-      "source": "工商時報",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42QWtLY2RoaXl1LU1Yak92QWdMMm5GUlZLZUtEeHVKY3hsT3c3U1RBbnhCZGs5Rl9oVERJeElUTVJEdVRaZGE0NTk0bUxuOHN3QjBiVERwNmpRU08wRTFv?oc=5",
-      "date": "2026-12-15",
-      "category": "at"
-    },
-    {
-      "title": "高齡商機搶起來！醫療展明年再進化",
-      "source": "鏡週刊Mirror Media",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41RTY4SXB3OXp3Q2JOQXFZcFJMamRpbnIwczdvN3pnbnl3TzRIbEI2ZGJuY1dPOVAxWEItMHhCa1VlTlRhU2o0LXJZQlhWbHVfa1dBSjR4ZGZUakJG?oc=5",
-      "date": "2026-12-14",
-      "category": "at"
-    },
-    {
-      "title": "〈國際醫療展〉2027國際醫療暨健康照護展啟動徵展 首次規劃智慧復健及醫療穿戴新商機",
-      "source": "鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5JenhCN184UlR5YXMyeFE5bVVsNUVwUmNBSXBBbTFHdWtHQnVUeFNZdVFWUGxWQXIwNVItVmtaWm1QaTQ3NnlaeGNQU0JiNDQ?oc=5",
-      "date": "2026-12-14",
-      "category": "at"
-    },
-    {
       "title": "屏東「從醫院到家」展覽 結合走讀認識長照|新創臺灣",
       "source": "僑新聞",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1FbDVpSFdfWVo5UlpuY1Vta1hIU3BEVW4zWWd5b0p5TlQ0YThKSFRhMUhvWVUzTkVhZWdCVm54ZEQ0NS1EM192U29ucw?oc=5",
@@ -37,11 +16,25 @@
       "category": "ltc"
     },
     {
-      "title": "台南輔具服務深入社區 新營忠政社區科技輔具特展吸引約200人",
-      "source": "蕃新聞",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPdDVlWnFlbkFlbEpjOS1kc3hxQWpFbWhXZHY2REVMLWhVUFRBMDVYbGF6WS1YTlhObGtyUFBlTTI4d2RKbUZVSXJVU0ViYlM3WHc?oc=5",
-      "date": "2026-12-09",
-      "category": "at"
+      "title": "高齡商機搶起來！醫療展明年再進化",
+      "source": "鏡週刊Mirror Media",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41RTY4SXB3OXp3Q2JOQXFZcFJMamRpbnIwczdvN3pnbnl3TzRIbEI2ZGJuY1dPOVAxWEItMHhCa1VlTlRhU2o0LXJZQlhWbHVfa1dBSjR4ZGZUakJG?oc=5",
+      "date": "2026-12-14",
+      "category": "ltc"
+    },
+    {
+      "title": "〈國際醫療展〉2027國際醫療暨健康照護展啟動徵展首次規劃智慧復健及醫療穿戴新商機｜新聞快訊｜豐雲學堂",
+      "source": "永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lNXg5VktlYzllSmJweVFWRmZyaTg2cjRaVGJxUi0wbjcxVFBaTHlpM1NjZDZFb09MV09FcHNfY2RPaGs3TXpycTBEWk52RThEZzl5dnBzQ1FoUEVtYzR4N1lqLUwxTTNJUlk1VjJVRUxFVzdkY0E?oc=5",
+      "date": "2026-12-13",
+      "category": "ltc"
+    },
+    {
+      "title": "醫療科技展2》AI提前預警洗腎低血 急診10秒判斷重症風險",
+      "source": "民報",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZN1Q0ZmhCWHlpQzZzUF9FZXo2RFlpdFRIWGRQaFRLMm9rb0k0RVhrQmhma0duUGc1dGo3c0xrck5VUUtwN3l1VUtVNnBvdndyLUFiMGhkNjJkSHVLQWF1Rw?oc=5",
+      "date": "2026-12-06",
+      "category": "telehealth"
     },
     {
       "title": "【台灣醫療科技展】2026台灣醫療科技展智慧照護全流程登場醫策會攜手五家智慧醫院打造零斷點就醫新體驗",
@@ -107,23 +100,9 @@
       "category": "smart"
     },
     {
-      "title": "友善觀展再升級！中美館「無階梯漫遊地圖」打造共融藝術體驗",
-      "source": "臺中市政府全球資訊網",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56NWlUQVcyaGljNGR4YUk1ZFoxUHRpYWtoQnZaTWV2cHRabUwxdjdKWTJzejllTVZUQzdWcl9OLVlVT1gyc3V1MHFXWUJvVWVGVlE?oc=5",
-      "date": "2026-12-03",
-      "category": "at"
-    },
-    {
       "title": "台灣醫療科技展今登場「AI機器人與遠距醫療」成主秀 各醫院亮點一次看",
       "source": "三立新聞",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBjTFNtLVlwbVRveGNrM2EwZkNrMmIyeTR1UU01SXdtX2cxR1FoQjcwSHlXVlpuRWgwWGU4U1A5Wl9IY1VNZkFDbE1aLWg?oc=5",
-      "date": "2026-12-03",
-      "category": "telehealth"
-    },
-    {
-      "title": "從遠洋船舶到偏鄉！高醫智慧醫療跨越山海守護健康2026醫療科技展呈現健康零距離、遠距醫療照護成果",
-      "source": "視傳媒",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uSkktaUVjaWlpN1hVOWhkSERxY18yRkNpT0t3T0J0LVdUQW1mVGpxdkwwS3lqa2NpcFhzMjYwYVhzOTJqc2JLZmhGWGhsNEhnQ0pKS0ZIUTRNazVzS1lwVzk3V3AxNUJVUHc4?oc=5",
       "date": "2026-12-03",
       "category": "telehealth"
     },
@@ -163,13 +142,6 @@
       "category": "smart"
     },
     {
-      "title": "勞動部第23屆金展獎表揚33家績優單位 首設就業支持組深化職場共融",
-      "source": "勞動部全球資訊網",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92NkhITER3WWRJcDFRTUxCQzZwaVBQbXNXQlljX0t5Vm15enJWcTIwOWl6LWQ4Z2VsNTA1eEc0NzI2dnI2Tm9VRmlIby1HN2QwbkJYOXFNNkM?oc=5",
-      "date": "2026-12-01",
-      "category": "at"
-    },
-    {
       "title": "遠東醫電連續兩年榮獲國家新創精進獎！ 攜手Microsoft及醫療夥伴參展2026台灣醫療科技展",
       "source": "今周刊",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQVdiWWRadFB5MHJTOWVNUVc2QW9KQ2N6SUptLVBPV2QxOGVzYzB1eF9LQnVNdVQ5bGxOSjJHdkktMGpydlU5MTVfM0RNUVFWZlVla1k3SnRoUV9ITkltRUI0YXJIWXdCU0JoSTFTUFp4UU1paUNOYXBKUC1CWWgyWg?oc=5",
@@ -182,34 +154,6 @@
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQa0JTVnpuLUFOMkV3WFl5dkh0bU1YMmM4bGlqeTBEUlJiMnAyaTVuczRNQ3RDMkt6aVRUSC03Nk1LYUZHZ1d0UnE4amtxcUZXU2Qxa2VqV0E1S0NJVmRFZlVlZmFGdlJLWi0yU0tfS2FQU2JRODAzUnVFY0pqWklqX1B0bkpkNlZLNTNtVg?oc=5",
       "date": "2026-11-20",
       "category": "smart"
-    },
-    {
-      "title": "伊甸身障服務成果展開幕 創造獨一無二的精彩",
-      "source": "中央社 CNA",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6Z0xOdWszcWtuQko0aVRtR1gyUHRrVm80UGxiTWRHZzR3Vjd2WjFISUYwdG91ZDZFRzJWYTdxNVBwenVoODV5Wldpc1UzVlRhUEQxQ2RB?oc=5",
-      "date": "2026-11-17",
-      "category": "at"
-    },
-    {
-      "title": "創世40週年特展「守護如石」遠百信義A13登場伊正深情力挺、沉浸體驗原床泡澡破除長照困境| 台灣好新聞",
-      "source": "LINE TODAY",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BaXprZG5xT3VGMUE0bHAxWGk0V0xRaFQ2VV9kTXFRWl9oeWZUdU9yOUpTME9Vby1aV2hVMzFfYWJhYXJLTnJsU296LWR5cUhEekFTZV9n?oc=5",
-      "date": "2026-11-07",
-      "category": "ltc"
-    },
-    {
-      "title": "伊甸基金會桃南輔具中心 失智症輔具展開展",
-      "source": "TCnews慈善新聞網",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CNDdBTmNPakdxTGFrNGhuMUMzc0tkTTFHM2sxVHJvclNHTEkwQnBTZkg2aG04SVRNU0FOLXZGT1EzSkd1YjU5Vno3X1NwV0hWUjFJUEVBNmFVdw?oc=5",
-      "date": "2026-11-05",
-      "category": "at"
-    },
-    {
-      "title": "伊正照顧失智父親曾感絕望！長照家庭的一天怎麼過？創世40周年特展帶你體驗",
-      "source": "TVBS 健康2.0",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5oV2tZcU9TSEZBWGNiRHlkWUFCOGh3NWlxeVFEcWxMdEUzYlZoVVkxeVFnNjJETTlzV0I0M0Z6RmlHNjNSdU11X0owOG15VlU?oc=5",
-      "date": "2026-11-04",
-      "category": "ltc"
     },
     {
       "title": "為展現長期照顧專業服務推動成果，高雄市政府衛生局昨（29）日於高雄市高齡整合長期照護中心舉辦「115年度長照專業服務聯繫會議暨主題展」，集結全市長照專業服務特約單位，透過27件真實服務案例，呈現物理治療師、職能治療師、語言治療師、護理師及營養師等",
