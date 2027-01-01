@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-12-31T14:32+08:00",
+  "updated_at": "2027-01-01T15:01+08:00",
   "items": [
-    {
-      "title": "2027台灣國際醫療暨健康照護展 徵展啟動",
-      "source": "中央社 CNA",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fdTlxZnFtd0RObnpaQXNyOVBrZmpVa0hnYXdrdy1qWENFWmxQWGt1YkdFNVowNDMxNEFZRXhMREliMDNzTXBwellaeEN6UlJGQmtzc1BTa1lrdw?oc=5",
-      "date": "2026-12-16",
-      "category": "ltc"
-    },
     {
       "title": "國際醫療暨健康照護展徵展啟動　聚焦智慧復健與醫療穿戴新商機",
       "source": "ETtoday財經雲",
@@ -56,6 +49,13 @@
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZN1Q0ZmhCWHlpQzZzUF9FZXo2RFlpdFRIWGRQaFRLMm9rb0k0RVhrQmhma0duUGc1dGo3c0xrck5VUUtwN3l1VUtVNnBvdndyLUFiMGhkNjJkSHVLQWF1Rw?oc=5",
       "date": "2026-12-06",
       "category": "telehealth"
+    },
+    {
+      "title": "高雄基督教醫院首度參與醫療科技展推動智慧醫療與區域整合照護| 金融理財",
+      "source": "中央社好生活",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIc0p5Sl9EbmlVMHBocjVBRVVSS2F5cGRUZ2NRODZmaFl2Z0Exb25vMlJTbnk3dk13bnBOdVlnbTA1UnNNZnQ2Zl90NVlRQjNMTl80Q1pnaGNXMldVVk04YlBMS2s?oc=5",
+      "date": "2026-12-04",
+      "category": "ltc"
     },
     {
       "title": "【台灣醫療科技展】2026台灣醫療科技展智慧照護全流程登場醫策會攜手五家智慧醫院打造零斷點就醫新體驗",
@@ -107,16 +107,16 @@
       "category": "smart"
     },
     {
-      "title": "第10屆台灣醫療科技展登場：推全新品牌 HXOVA，AI 代理、雲端訂閱成智慧醫療焦點",
-      "source": "CIO Taiwan",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1tMlVKZVlfUk5OakZqaHhTUzYtVTdoaWYwYmEtc2JRX2ktY2pfZWR3UUY1TC12Y3NHVmlSanc3cWxWWTRo?oc=5",
+      "title": "彰基130智慧醫療展 AI助攻搶救腦中風、護理減負擔",
+      "source": "優活健康網",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hN0lIN2h1Vm8wa081X0ppZkVJLTBaRjloUHFka19BUFdGWkZlcU1LSlZpRVRxMXBzT0pzUVFMNXpRdVZaYzhaLV90TUQ0TzdlRmM0?oc=5",
       "date": "2026-12-04",
       "category": "smart"
     },
     {
-      "title": "彰基130智慧醫療展 AI助攻搶救腦中風、護理減負擔",
-      "source": "優活健康網",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hN0lIN2h1Vm8wa081X0ppZkVJLTBaRjloUHFka19BUFdGWkZlcU1LSlZpRVRxMXBzT0pzUVFMNXpRdVZaYzhaLV90TUQ0TzdlRmM0?oc=5",
+      "title": "第10屆台灣醫療科技展登場：推全新品牌 HXOVA，AI 代理、雲端訂閱成智慧醫療焦點",
+      "source": "CIO Taiwan",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1tMlVKZVlfUk5OakZqaHhTUzYtVTdoaWYwYmEtc2JRX2ktY2pfZWR3UUY1TC12Y3NHVmlSanc3cWxWWTRo?oc=5",
       "date": "2026-12-04",
       "category": "smart"
     },
@@ -163,16 +163,16 @@
       "category": "telehealth"
     },
     {
-      "title": "〈醫療科技展〉醫療科技展登場 蕭美琴：打造智慧醫療與生醫業護體神山",
-      "source": "Yahoo 財經",
-      "link": "https://news.google.com/rss/articles/CBMiygNBVV95cUxPdWhsLTNnZzJzX3BRbDJJdGVEZUltSnBmTGRTMmJ0ckNLRlh5UW9qUTRRcF9XUmc0WDREYTJHcEdwblZtUXIwa1ctYkhhZ0lTcGtNdW0teHNWMWtNdElWUjNKdlRQNjFSOHpsTG5FZWU1NmoxZ2ljNTZ0QTVLeXFSbUE2MHU4UllFUk9nU2dqZVRZR2VaYzlfcW1PRnZNYlZFak9WTGJNS2JKeUJ2MjhfSGpzN1RFMkpOcHQ4MkVPWi1tbW1RYzl0N0FEckxJZGZDcmxoVDZFNk81UTFFbE0zclAyMDFNYld4SnI5R0hyWTVxR1d3WV8zd2FnVkZfUDQ2cE1GQU95dDZIU3dORFcxTmUxS1VYTTR6aGxtc3FkMklBTjZBTW03S0JKdVlHQmU1RmFIN0Nva29zZnJvLUpkOW5zekMxVmlMN3hjYUFTRm1IbkhVREpzZXVFQmhpaGNGYTQ3aEZhSERhYmVROWRYa29fSWJ5WUxGb0EwNjhfSS10d2ZhWklCVV84cVpJWnp4UHRxZXZMc3hSTUlWZU1xYXdXUkxuNHdJMXlFRDRjNEpTMHFIZmt2YTc4bHNNTlpBY2h3OUQtREJiZw?oc=5",
+      "title": "仁寶參展醫療科技展 秀智慧醫療營運協同解決方案 - 頭條新聞 - 新聞",
+      "source": "MoneyDJ理財網",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeHpfaVJQOElsQllPSmF4THNCcHc2Wnp2TDA1QS16X2pxc0UzcG8yWjN4RGlaNmZ0YU5VbEtUTjlYN25EdHZXeEZ3STNUTVpVYTdzN09MZXA1ak9HQml2RnFLbnRheEI1NGthNnpRZmc0S3FKa1lVQ1h2TEdVX095Nkt0UjNQYW9CYjdoMV9mVHRhdw?oc=5",
       "date": "2026-12-03",
       "category": "smart"
     },
     {
-      "title": "仁寶參展醫療科技展 秀智慧醫療營運協同解決方案 - 頭條新聞 - 新聞",
-      "source": "MoneyDJ理財網",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeHpfaVJQOElsQllPSmF4THNCcHc2Wnp2TDA1QS16X2pxc0UzcG8yWjN4RGlaNmZ0YU5VbEtUTjlYN25EdHZXeEZ3STNUTVpVYTdzN09MZXA1ak9HQml2RnFLbnRheEI1NGthNnpRZmc0S3FKa1lVQ1h2TEdVX095Nkt0UjNQYW9CYjdoMV9mVHRhdw?oc=5",
+      "title": "醫療科技展｜智慧醫療有望成下座護國神山！ 鴻海姜志雄：台灣不是要卡位而是要「作莊」",
+      "source": "Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMihARBVV95cUxNSGVGVDhULTMtSU96YmhzVTdhZU1fT09yd3lLN2RyTjg1ekxyTFVtRWFHekZQVlhLNHpZQl9aY0NCV3BSR0FaNkhRelAwemVCNWltVXZhWkRYbXEzbWZ5UktsWW9BQWNzdVphT2xSaEJhX3JMMlE4eHZncWlpS3lSZ3ExUUlnZ0MxSHhRUWpueXA0MXpsZWdsb3d5QTVsVDFmZXMxdjdVSlBUZVh5bjBXdkVzUDQ2RkMtZ2tLaFktVnY2bzM2V0pYUUpBZTc5b1JLZWFaR1A4SWxpSm1QcWY2eTRrOGxiUnJ5aGxnbXNqWkswSGx4WFVFRU9pWGM0UEpxNWdxMVR0azBvTDNjWnhqZnlweE8yaDZOSWR0UE5faHdCM2tEY3QxT0cyMU9xenFmTURYVXladDh5MVV3cFRuaEI2eXU0YjE1SU1LRnFrbER4RHJxdGFTUWN5NUVqaVE2SHRnQ0NTa3Q5dFd4Q1VUV1N6eVA3TU9HbEx5SDFMZW9UeTJiVC1USkJnbmdIcGxTcXh1ZXhvMWFTbTZ0eDFLQ3J1anU4N2JXRXoyRkwzQTZqN01SdEx4MXpnVFJfdXNLQWZFSGlDZEl0cWU4VHptRmZ3Q0VpV1NQMDRweGpqWWpKX21rYnRtTmNwdDc2YzBMY1Q0bW4wMGh1aUtiNU40RGdOSFc?oc=5",
       "date": "2026-12-03",
       "category": "smart"
     },
